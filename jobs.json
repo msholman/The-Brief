@@ -1,134 +1,281 @@
 {
- "updated": "2026-11-30T15:05:04Z",
- "count": 821,
+ "updated": "2026-12-01T22:24:33Z",
+ "count": 863,
  "jobs": [
   {
-   "title": "Director, Content Strategy",
-   "url": "https://www.linkedin.com/jobs/view/4480182195",
-   "description": "New York, NY, USA",
-   "date": "2026-11-27",
+   "title": "Senior Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4494501663",
+   "description": "Indore, Madhya Pradesh, India",
+   "date": "2026-12-01",
    "source": "Linkedin",
-   "company": "Noom",
+   "company": "Herbal Deck",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 35,
+   "fit_reason": "Generic content writing, non-health, India-based"
+  },
+  {
+   "title": "Research & Content Writer (Healthcare)",
+   "url": "https://www.linkedin.com/jobs/view/4494894270",
+   "description": "Noida, Uttar Pradesh, India",
+   "date": "2026-12-01",
+   "source": "Linkedin",
+   "company": "Digital Honchos",
    "types": [],
    "locations": [],
    "category": "writing",
    "fit_score": 72,
-   "fit_reason": "Content strategy director, health/wellness, but in-office"
+   "fit_reason": "Healthcare content, India-based, remote likely"
   },
   {
-   "title": "Director, Content Strategy",
-   "url": "https://www.linkedin.com/jobs/view/4480172589",
-   "description": "Princeton, NJ, USA",
-   "date": "2026-11-27",
+   "title": "Copywriter, Web Content & Accessibility",
+   "url": "https://www.linkedin.com/jobs/view/4471148404",
+   "description": "Denver, CO, USA",
+   "date": "2026-11-30",
    "source": "Linkedin",
-   "company": "Noom",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Content strategy director, health/wellness, but in-office"
-  },
-  {
-   "title": "Content Strategist Sr",
-   "url": "https://www.linkedin.com/jobs/view/4468948234",
-   "description": "Long Beach, CA, USA",
-   "date": "2026-11-26",
-   "source": "Linkedin",
-   "company": "SCAN",
+   "company": "DaVita Kidney Care",
    "types": [],
    "locations": [],
    "category": "writing",
    "fit_score": 78,
-   "fit_reason": "Healthcare content strategist, senior level, location flexible"
+   "fit_reason": "Healthcare copywriting, accessibility focus, in-office location"
   },
   {
-   "title": "Associate Director, Scientific Strategy",
-   "url": "https://www.linkedin.com/jobs/view/4486773517",
-   "description": "Toronto, Ontario, Canada",
+   "title": "Content Writer // HealthCare SaaS",
+   "url": "https://www.linkedin.com/jobs/view/4496508459",
+   "description": "Tampa, FL, USA",
+   "date": "2026-11-30",
+   "source": "Linkedin",
+   "company": "PracticeSuite, Inc.",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 81,
+   "fit_reason": "Healthcare SaaS content, strong fit, in-office Florida"
+  },
+  {
+   "title": "Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4494529351",
+   "description": "Mumbai, Maharashtra, India",
+   "date": "2026-11-30",
+   "source": "Linkedin",
+   "company": "Ace Blend",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 20,
+   "fit_reason": "Generic copywriting, non-health, India-based"
+  },
+  {
+   "title": "Senior Copywriter- Promotional Medical Writing",
+   "url": "https://www.linkedin.com/jobs/view/4462302196",
+   "description": "New York, NY, USA",
+   "date": "2026-11-30",
+   "source": "Linkedin",
+   "company": "Precision AQ",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 68,
+   "fit_reason": "Medical copywriting, promotional focus, in-office NY"
+  },
+  {
+   "title": "Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4495277041",
+   "description": "Istanbul, Türkiye",
    "date": "2026-11-26",
    "source": "Linkedin",
+   "company": "Memorial Healthcare Group",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 62,
+   "fit_reason": "Healthcare content, in-office international location"
+  },
+  {
+   "title": "Senior Medical Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4478146039",
+   "description": "London, England, UK",
+   "date": "2026-11-25",
+   "source": "Linkedin",
    "company": "Klick",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 76,
+   "fit_reason": "Senior medical copywriting, strong fit, international"
+  },
+  {
+   "title": "Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4494682789",
+   "description": "Latin America",
+   "date": "2026-11-25",
+   "source": "Linkedin",
+   "company": "elev8.io",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 25,
+   "fit_reason": "Non-health content, Latin America location"
+  },
+  {
+   "title": "Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4494314924",
+   "description": "Dindigul, Tamil Nadu, India",
+   "date": "2026-11-24",
+   "source": "Linkedin",
+   "company": "My Smart Aligners",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 35,
+   "fit_reason": "Health-adjacent but India-based, unclear scope"
+  },
+  {
+   "title": "Communications Creative Writer - HRI",
+   "url": "https://www.linkedin.com/jobs/view/4494379915",
+   "description": "Scottsdale, AZ, USA",
+   "date": "2026-11-24",
+   "source": "Linkedin",
+   "company": "HonorHealth",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 72,
+   "fit_reason": "Healthcare org, creative writing, in-office Arizona"
+  },
+  {
+   "title": "Senior Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4493647886",
+   "description": "Jaipur, Rajasthan, India",
+   "date": "2026-11-23",
+   "source": "Linkedin",
+   "company": "ViralChilly: Create | Grow | Learn",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 20,
+   "fit_reason": "Generic content, India-based, non-health focus"
+  },
+  {
+   "title": "Medical Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4459325399",
+   "description": "Riga, Riga, Latvia",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "Roche",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 78,
+   "fit_reason": "Medical copywriting at pharma giant, Latvia-based"
+  },
+  {
+   "title": "Medical Content Creator",
+   "url": "https://www.linkedin.com/jobs/view/4492134905",
+   "description": "Cairo, Cairo, Egypt",
+   "date": "2026-11-19",
+   "source": "Linkedin",
+   "company": "American Association for Continuous Education",
    "types": [],
    "locations": [],
    "category": "other"
   },
   {
-   "title": "Senior Content Designer",
-   "url": "https://www.linkedin.com/jobs/view/4492997467",
-   "description": "USA",
-   "date": "2026-11-20",
+   "title": "Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4491805560",
+   "description": "Bengaluru, Karnataka, India",
+   "date": "2026-11-18",
    "source": "Linkedin",
-   "company": "Virta Health",
+   "company": "HealthMinds Consulting Pvt. Ltd",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 65,
+   "fit_reason": "Medical writing consulting, India-based, unclear format"
+  },
+  {
+   "title": "Senior Copywriter, Promotional Medical Writing",
+   "url": "https://www.linkedin.com/jobs/view/4483691321",
+   "description": "New York, NY, USA",
+   "date": "2026-11-18",
+   "source": "Linkedin",
+   "company": "Precision Medicine Group",
    "types": [],
    "locations": [],
    "category": "writing",
    "fit_score": 85,
-   "fit_reason": "Healthcare content design, senior, digital health company"
+   "fit_reason": "Senior medical copywriter, NYC, promotional healthcare"
   },
   {
-   "title": "Content Marketing (Healthcare BU)",
-   "url": "https://www.linkedin.com/jobs/view/4474959721",
-   "description": "Bangalore Urban, Karnataka, India",
+   "title": "Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4491119455",
+   "description": "Mumbai, Maharashtra, India",
    "date": "2026-11-17",
    "source": "Linkedin",
-   "company": "Cognizant",
+   "company": "Pharmizza Technology Solutions Pvt Ltd",
    "types": [],
    "locations": [],
    "category": "writing",
-   "fit_score": 68,
-   "fit_reason": "Healthcare content marketing, but offshore India location"
+   "fit_score": 40,
+   "fit_reason": "Medical tech but India-based, vague details"
   },
   {
-   "title": "Director, Content Strategy (Healthcare)",
-   "url": "https://www.linkedin.com/jobs/view/4489500892",
-   "description": "New York, NY, USA",
-   "date": "2026-11-13",
+   "title": "Medical Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4443733081",
+   "description": "Toronto, Ontario, Canada",
+   "date": "2026-11-16",
    "source": "Linkedin",
-   "company": "Weber Shandwick",
+   "company": "Havas Health Network",
    "types": [],
    "locations": [],
+   "category": "writing",
+   "fit_score": 80,
+   "fit_reason": "Medical copywriting, Canada-based, health network"
+  },
+  {
+   "title": "Medical Content Writer",
+   "url": "https://www.linkedin.com/jobs/view/4487696324",
+   "description": "Hyderabad, Telangana, India",
+   "date": "2026-11-09",
+   "source": "Linkedin",
+   "company": "WhiteCoats",
+   "types": [],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 55,
+   "fit_reason": "Medical content, India-based, unclear seniority level"
+  },
+  {
+   "title": "Medical Web Writer",
+   "url": "https://www.linkedin.com/jobs/view/4485087768",
+   "description": "Overland Park, KS, USA",
+   "date": "2026-11-04",
+   "source": "Linkedin",
+   "company": "Lifted Logic",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer",
+   "url": "https://www.indeed.com/viewjob?jk=cf74cf90a0cc861e",
+   "description": "Remote, USA · **Scientific Leadership & Client Partnership**\n\n* Serve as a scientific lead for assigned projects, providing therapeutic area, product, and disease-state expertise.\n* Develop scientifically sound, clinically relevant, and strategically positioned content with minimal oversight.\n* Build productive relationships with cl",
+   "date": "2026-12-01",
+   "source": "Indeed",
+   "company": "BluPrint Oncology Concepts, LLC",
+   "pay_min": 90000,
+   "pay_max": 100000,
+   "pay_period": "annual",
+   "pay_display": "$90,000–$100,000/an",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
    "category": "writing",
    "fit_score": 82,
-   "fit_reason": "Healthcare content strategy director, strong fit, in-office"
-  },
-  {
-   "title": "Director, Content Strategy (Healthcare)",
-   "url": "https://www.linkedin.com/jobs/view/4489504531",
-   "description": "Boston, MA, USA",
-   "date": "2026-11-13",
-   "source": "Linkedin",
-   "company": "Weber Shandwick",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 88,
-   "fit_reason": "Healthcare content strategy director, strong fit, Boston area"
-  },
-  {
-   "title": "Strategic Content Lead",
-   "url": "https://www.linkedin.com/jobs/view/4341067964",
-   "description": "Cranbury, NJ, USA",
-   "date": "2026-11-10",
-   "source": "Linkedin",
-   "company": "MJH Life Sciences®",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 75,
-   "fit_reason": "Medical content lead, healthcare publishing, location onsite"
-  },
-  {
-   "title": "Sr. Content Strategist Patient Education",
-   "url": "https://www.linkedin.com/jobs/view/4488031687",
-   "description": "Newark, NJ, USA",
-   "date": "2026-11-05",
-   "source": "Linkedin",
-   "company": "WebMD Ignite",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 75,
-   "fit_reason": "Patient education & strategy, strong fit; location concern"
+   "fit_reason": "Medical writing, remote, strong health credentials"
   },
   {
    "title": "Medical Writer, Encores",
@@ -145,9 +292,7 @@
     "full-time"
    ],
    "locations": [],
-   "category": "writing",
-   "fit_score": 65,
-   "fit_reason": "Medical writing, pharma; in-office location, mid-level role"
+   "category": "writing"
   },
   {
    "title": "YouTube Video Editor for Health & Nutrition Channel (8 videos/month, ongoing)",
@@ -167,8 +312,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 15,
-   "fit_reason": "Pay far below floor; video editing not writing"
+   "fit_score": 25,
+   "fit_reason": "Video editing, below pay floor, minimal writing"
   },
   {
    "title": "Senior Medical Writer",
@@ -179,14 +324,12 @@
    "company": "BOLDSCIENCE",
    "types": [],
    "locations": [],
-   "category": "writing",
-   "fit_score": 60,
-   "fit_reason": "Medical writing; in-office, agency-based, limited detail"
+   "category": "writing"
   },
   {
    "title": "Medical Editor - Market Access Marketing",
-   "url": "https://www.indeed.com/viewjob?jk=f6f49070061092ec",
-   "description": "Gladstone, NJ, USA · **Precision AQ – Market Access Marketing**, the **top payer marketing agency**, supports global pharmaceutical and life sciences clients in the achievement of commercial excellence. We excel at demonstrating the economic, clinical, and societal value of creative medical treatments to payers, providers, patients, and po",
+   "url": "https://www.indeed.com/viewjob?jk=1ac68b446f0e6327",
+   "description": "Philadelphia, PA, USA · **Precision AQ – Market Access Marketing**, the **top payer marketing agency**, supports global pharmaceutical and life sciences clients in the achievement of commercial excellence. We excel at demonstrating the economic, clinical, and societal value of creative medical treatments to payers, providers, patients, and po",
    "date": "2026-11-19",
    "source": "Indeed",
    "company": "Precision Medicine Group",
@@ -196,14 +339,12 @@
    "pay_display": "$54,000–$81,600/an",
    "types": [],
    "locations": [],
-   "category": "writing",
-   "fit_score": 55,
-   "fit_reason": "Medical editing healthcare; in-office, below salary floor"
+   "category": "writing"
   },
   {
    "title": "Sr. Manager, Regulatory Writer",
-   "url": "https://www.indeed.com/viewjob?jk=330e8293b55a5608",
-   "description": "Los Angeles, CA, USA · **Position:** Regulatory Writer (Sr. Manager)  \n**Department:** Development – Regulatory Affairs  \n**Location:** Remote (PST Zone) with occasional travel for team and client meetings  \n**Reports To:** Associate Director, Regulatory Writing and Strategy\n\n**Position Summary**\n\nThe Senior Manager, Regulatory Writing will",
+   "url": "https://www.indeed.com/viewjob?jk=aa8645f967a06aef",
+   "description": "Thousand Oaks, CA, USA · **Position:** Regulatory Writer (Sr. Manager)  \n**Department:** Development – Regulatory Affairs  \n**Location:** Remote (PST Zone) with occasional travel for team and client meetings  \n**Reports To:** Associate Director, Regulatory Writing and Strategy\n\n**Position Summary**\n\nThe Senior Manager, Regulatory Writing will",
    "date": "2026-11-18",
    "source": "Indeed",
    "company": "Angitia Incorporated Limited",
@@ -216,8 +357,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 82,
-   "fit_reason": "Remote regulatory writing, strong health fit, excellent pay"
+   "fit_score": 75,
+   "fit_reason": "Regulatory writing, remote, strong healthcare fit"
   },
   {
    "title": "Senior Medical Writer",
@@ -233,8 +374,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 75,
-   "fit_reason": "Remote medical writing, healthcare focus, pay not stated"
+   "fit_score": 72,
+   "fit_reason": "Medical writing, remote, medical device focus"
   },
   {
    "title": "Associate Medical Writer",
@@ -250,8 +391,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Remote medical writing, CRO clinical focus, pay unstated"
+   "fit_score": 70,
+   "fit_reason": "Medical writing CRO, remote, clinical research"
   },
   {
    "title": "RWE Senior Medical Writer",
@@ -267,8 +408,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 70,
-   "fit_reason": "Remote RWE writing, healthcare intelligence, pay not stated"
+   "fit_score": 68,
+   "fit_reason": "Real-world evidence medical writing, healthcare focus"
   },
   {
    "title": "Technical Writer III - CDP",
@@ -285,14 +426,12 @@
     "full-time"
    ],
    "locations": [],
-   "category": "writing",
-   "fit_score": 68,
-   "fit_reason": "Technical writing, healthcare research; in-office location"
+   "category": "writing"
   },
   {
    "title": "Director, Medical Writing - Market Access Promotional Agency",
-   "url": "https://www.indeed.com/viewjob?jk=66c50fe455ec417b",
-   "description": "New York, NY, USA · **PRECISION AQ**, the top payer marketing agency, supports global pharmaceutical and life sciences clients in the achievement of commercial excellence. We excel at demonstrating the economic, clinical, and societal value of creative medical treatments to payers, providers, patients, and policymakers. As leaders in the",
+   "url": "https://www.indeed.com/viewjob?jk=6c7a43f210a87aa5",
+   "description": "Boston, MA, USA · **PRECISION AQ**, the top payer marketing agency, supports global pharmaceutical and life sciences clients in the achievement of commercial excellence. We excel at demonstrating the economic, clinical, and societal value of creative medical treatments to payers, providers, patients, and policymakers. As leaders in the",
    "date": "2026-11-06",
    "source": "Indeed",
    "company": "Precision Medicine Group",
@@ -302,9 +441,7 @@
    "pay_display": "$120,000–$160,000/an",
    "types": [],
    "locations": [],
-   "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Medical writing director, strong salary; in-office NYC"
+   "category": "writing"
   },
   {
    "title": "Freelance Medical Editor (West Coast)",
@@ -324,7 +461,7 @@
    "locations": [],
    "category": "writing",
    "fit_score": 85,
-   "fit_reason": "Freelance medical editing, pharmaceutical, $60-70/hr, strong fit"
+   "fit_reason": "Medical editing, pharmaceutical focus, freelance, $60-70/hr rate"
   },
   {
    "title": "Freelance Medical/Legal Post-Editors (English-Latvian)",
@@ -340,40 +477,6 @@
    "category": "other"
   },
   {
-   "title": "Associate Medical Writer, Market Access",
-   "url": "https://www.indeed.com/viewjob?jk=d2bf705707781cba",
-   "description": "Gladstone, NJ, USA · **Position Summary:**\n\nThe Associate Medical Writer will aid and support to the Clinical Services team on aspects of writing, revising, and annotating promotional medical content. This role will also assist with identifying supporting documentation, organizing references, checking accuracy of cited information, and eva",
-   "date": "2026-11-03",
-   "source": "Indeed",
-   "company": "Precision Medicine Group",
-   "pay_min": 55000,
-   "pay_max": 70000,
-   "pay_period": "annual",
-   "pay_display": "$55,000–$70,000/an",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 52,
-   "fit_reason": "Medical writing, healthcare; in-office, below salary floor"
-  },
-  {
-   "title": "Associate Medical Writer, Market Access",
-   "url": "https://www.indeed.com/viewjob?jk=13c21f715d201583",
-   "description": "Gladstone, NJ, USA · **Position Summary:**\n\nThe Associate Medical Writer will aid and support to the Clinical Services team on aspects of writing, revising, and annotating promotional medical content. This role will also assist with identifying supporting documentation, organizing references, checking accuracy of cited information, and eva",
-   "date": "2026-11-03",
-   "source": "Indeed",
-   "company": "Precision AQ",
-   "pay_min": 55000,
-   "pay_max": 70000,
-   "pay_period": "annual",
-   "pay_display": "$55,000–$70,000/an",
-   "types": [],
-   "locations": [],
-   "category": "writing",
-   "fit_score": 52,
-   "fit_reason": "Medical writing, healthcare; in-office, below salary floor"
-  },
-  {
    "title": "Associate Director, Medical Writing - Experimental Medicine - Remote",
    "url": "https://www.indeed.com/viewjob?jk=64e228580eb64e64",
    "description": "Ridgefield, CT, USA · Boehringer Ingelheim is currently seeking a talented and innovative Associate Director to join our Medical Writing department.\n\nThe Associate Director of Medical Writing devises and executes document strategy and timelines in clinical development programs when assuming the role of Asset Medical Writing Lead with the ul",
@@ -387,8 +490,221 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 68,
-   "fit_reason": "Medical writing strategy, clinical development, in-office location penalized"
+   "fit_score": 75,
+   "fit_reason": "Medical writing, clinical development, strategy focus"
+  },
+  {
+   "title": "Senior Medical Writer Remote (Philadelphia)",
+   "url": "https://www.linkedin.com/jobs/view/4496269730",
+   "description": "Philadelphia, PA, USA · nan",
+   "date": "2026-12-01",
+   "source": "Linkedin",
+   "company": "Jobgether",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 50,
+   "fit_reason": "Medical writer, missing job details entirely"
+  },
+  {
+   "title": "FSP Principal Medical Writer (Regulatory) - Client-Dedicated",
+   "url": "https://www.linkedin.com/jobs/view/4487484263",
+   "description": "Milan, Lombardy, Italy · nan",
+   "date": "2026-12-01",
+   "source": "Linkedin",
+   "company": "Thermo Fisher Scientific",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4480568807",
+   "description": "Markham, Ontario, Canada · nan",
+   "date": "2026-11-29",
+   "source": "Linkedin",
+   "company": "Everest Clinical Research",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4480580380",
+   "description": "Markham, Ontario, Canada · nan",
+   "date": "2026-11-28",
+   "source": "Linkedin",
+   "company": "Everest Clinical Research",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Medical Writer II / メディカルライターII (在宅勤務可)",
+   "url": "https://www.linkedin.com/jobs/view/4486581159",
+   "description": "Tokyo, Tokyo, Japan · nan",
+   "date": "2026-11-26",
+   "source": "Linkedin",
+   "company": "Parexel",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4490144914",
+   "description": "Zhejiang, China · nan",
+   "date": "2026-11-26",
+   "source": "Linkedin",
+   "company": "Thermo Fisher Scientific",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "[Innovative Medicine] R&D, Medical Writer III, Japan Medical Writing, Regulatory Medical Writing, Global Development",
+   "url": "https://www.linkedin.com/jobs/view/4431610905",
+   "description": "Chiyoda, Tokyo, Japan · nan",
+   "date": "2026-11-21",
+   "source": "Linkedin",
+   "company": "Johnson & Johnson Innovative Medicine",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer - Diagnostics",
+   "url": "https://www.linkedin.com/jobs/view/4492964555",
+   "description": "London Area, UK · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "ProPharma",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4459091991",
+   "description": "Yardley, PA, USA · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "Nucleus Global, an Inizio Company",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4465306499",
+   "description": "West Chester, PA, USA · nan",
+   "date": "2026-11-18",
+   "source": "Linkedin",
+   "company": "Synchrony Group, LLC",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "RWE Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4490121457",
+   "description": "Blue Bell, PA, USA · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "ICON plc",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "RWE Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4490114733",
+   "description": "Reading, England, UK · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "ICON plc",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4490103982",
+   "description": "Utrecht, Utrecht, Netherlands · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "ICON Strategic Solutions",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4456266247",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "Omnicom Health Medical Communications",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "高级医学撰写",
+   "url": "https://www.linkedin.com/jobs/view/4489721003",
+   "description": "Shanghai, Shanghai, China · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "CARsgen Therapeutics",
+   "types": [],
+   "locations": [],
+   "category": "other"
+  },
+  {
+   "title": "Senior Medical Writer [Medical Communications/Publications]",
+   "url": "https://www.linkedin.com/jobs/view/4463071411",
+   "description": "Philadelphia, PA, USA · nan",
+   "date": "2026-11-13",
+   "source": "Linkedin",
+   "company": "Citrus Health Group",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Lead Medical Writer",
+   "url": "https://www.linkedin.com/jobs/view/4474310733",
+   "description": "Yardley, PA, USA · nan",
+   "date": "2026-11-13",
+   "source": "Linkedin",
+   "company": "Nucleus Global, an Inizio Company",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Medical Writer (Publication Specialist)",
+   "url": "https://www.linkedin.com/jobs/view/4489684045",
+   "description": "Japan · nan",
+   "date": "2026-11-11",
+   "source": "Linkedin",
+   "company": "Syneos Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Writer – Clinical Study Reports & Scientific Publications",
+   "url": "https://www.linkedin.com/jobs/view/4486140081",
+   "description": "Bengaluru, Karnataka, India · nan",
+   "date": "2026-11-02",
+   "source": "Linkedin",
+   "company": "MS CLINICAL RESEARCH",
+   "types": [],
+   "locations": [],
+   "category": "writing"
   },
   {
    "title": "Public Health Communications & Outreach Specialist",
@@ -409,138 +725,7 @@
    ],
    "category": "marketing",
    "fit_score": 72,
-   "fit_reason": "Health-focused, remote/hybrid, but salary slightly below floor"
-  },
-  {
-   "title": "Communications Program Manager, Tennessee Memory Care Assessment Network (MCAN)-100% Onsite",
-   "url": "https://www.linkedin.com/jobs/view/4494276721",
-   "description": "Nashville Metropolitan Area · nan",
-   "date": "2026-11-29",
-   "source": "Linkedin",
-   "company": "Vanderbilt University Medical Center",
-   "types": [],
-   "locations": [
-    "onsite"
-   ],
-   "category": "marketing",
-   "fit_score": 48,
-   "fit_reason": "Healthcare communications; 100% onsite requirement disqualifying"
-  },
-  {
-   "title": "Communications Specialist - Aspire Health",
-   "url": "https://www.linkedin.com/jobs/view/4435193934",
-   "description": "Monterey, CA, USA · nan",
-   "date": "2026-11-28",
-   "source": "Linkedin",
-   "company": "Montage Health",
-   "types": [],
-   "locations": [],
-   "category": "marketing",
-   "fit_score": 50,
-   "fit_reason": "Healthcare communications; minimal details, in-office location"
-  },
-  {
-   "title": "Vice President, Client Experience",
-   "url": "https://www.linkedin.com/jobs/view/4479175597",
-   "description": "New York, NY, USA · nan",
-   "date": "2026-11-28",
-   "source": "Linkedin",
-   "company": "Weber Shandwick",
-   "types": [],
-   "locations": [],
-   "category": "other"
-  },
-  {
-   "title": "Senior/ Assistant Manager, Communications",
-   "url": "https://www.linkedin.com/jobs/view/4490854552",
-   "description": "Singapore, Singapore · nan",
-   "date": "2026-11-18",
-   "source": "Linkedin",
-   "company": "National University Polyclinics",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "CDI - CONSULTANT RP & INFLUENCE (SANTE / MEDICAL) - F/H",
-   "url": "https://www.linkedin.com/jobs/view/4491167279",
-   "description": "Puteaux, Île-de-France, France · nan",
-   "date": "2026-11-17",
-   "source": "Linkedin",
-   "company": "HAVAS Red Health",
-   "types": [],
-   "locations": [],
-   "category": "other"
-  },
-  {
-   "title": "Senior Assistant Manager / Manager, Corporate Communications",
-   "url": "https://www.linkedin.com/jobs/view/4490594013",
-   "description": "Singapore, Singapore · nan",
-   "date": "2026-11-13",
-   "source": "Linkedin",
-   "company": "Khoo Teck Puat Hospital",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Manager of Behavioral Health Marketing and Communications",
-   "url": "https://www.linkedin.com/jobs/view/4488050632",
-   "description": "Houston, TX, USA · nan",
-   "date": "2026-11-05",
-   "source": "Linkedin",
-   "company": "UTHealth Houston",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Senior Assistant Manager / Manager, Corporate Communications",
-   "url": "https://www.linkedin.com/jobs/view/4486346609",
-   "description": "Yishun, North Region, Singapore · nan",
-   "date": "2026-11-04",
-   "source": "Linkedin",
-   "company": "Khoo Teck Puat Hospital",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Deputy Director, Communications",
-   "url": "https://www.linkedin.com/jobs/view/4486000737",
-   "description": "Singapore, Singapore · nan",
-   "date": "2026-11-03",
-   "source": "Linkedin",
-   "company": "NHG Population Health",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Director External Communications",
-   "url": "https://www.linkedin.com/jobs/view/4485039171",
-   "description": "Miami, FL, USA · nan",
-   "date": "2026-11-03",
-   "source": "Linkedin",
-   "company": "MoonLake Immunotherapeutics (NASDAQ: MLTX)",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Group Copy Supervisor - Healthcare Advertising",
-   "url": "https://www.indeed.com/viewjob?jk=0f094af528a3dcb5",
-   "description": "Peapack and Gladstone, NJ, USA · **Why Precision AQ – Advertising**\n\nWhen you love what you do, it won't feel like work. Who says your calling and career have to be mutually exclusive? People who join us at Precision AQ are drawn to our agency because of their passion for and commitment to truly cutting-edge and incredible work – they stay for our eth",
-   "date": "2026-11-17",
-   "source": "Indeed",
-   "company": "Precision Medicine Group",
-   "pay_min": 100000,
-   "pay_max": 130000,
-   "pay_period": "annual",
-   "pay_display": "$100,000–$130,000/an",
-   "types": [],
-   "locations": [],
-   "category": "other"
+   "fit_reason": "Public health focus, remote option, but below salary floor"
   },
   {
    "title": "Group Copy Supervisor - Healthcare Advertising",
@@ -558,33 +743,302 @@
    "category": "other"
   },
   {
-   "title": "Head of Brand",
-   "url": "https://www.indeed.com/viewjob?jk=88b72af83183b859",
-   "description": "Remote, USA · Cofertility is a Series A company focused on the fast-growing field of fertility and family planning. Through Cofertility Freeze, women can freeze their eggs for free when they donate eggs to a family who can't otherwise conceive. Cofertility Family serves as a more transparent, ethical egg donor matching platform. We",
-   "date": "2026-11-27",
+   "title": "Group Copy Supervisor - Healthcare Advertising",
+   "url": "https://www.indeed.com/viewjob?jk=0f094af528a3dcb5",
+   "description": "Peapack and Gladstone, NJ, USA · **Why Precision AQ – Advertising**\n\nWhen you love what you do, it won't feel like work. Who says your calling and career have to be mutually exclusive? People who join us at Precision AQ are drawn to our agency because of their passion for and commitment to truly cutting-edge and incredible work – they stay for our eth",
+   "date": "2026-11-17",
    "source": "Indeed",
-   "company": "Cofertility",
+   "company": "Precision Medicine Group",
+   "pay_min": 100000,
+   "pay_max": 130000,
+   "pay_period": "annual",
+   "pay_display": "$100,000–$130,000/an",
+   "types": [],
+   "locations": [],
+   "category": "other"
+  },
+  {
+   "title": "21GRAMS- Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4479896182",
+   "description": "Chicago, IL, USA · nan",
+   "date": "2026-11-27",
+   "source": "Linkedin",
+   "company": "Real Chemistry",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4486906188",
+   "description": "Toronto, Ontario, Canada · nan",
+   "date": "2026-11-27",
+   "source": "Linkedin",
+   "company": "Klick",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4451456398",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-27",
+   "source": "Linkedin",
+   "company": "Omnicom Health Market Access",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4485797212",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-24",
+   "source": "Linkedin",
+   "company": "Publicis Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "CopyWriter",
+   "url": "https://www.linkedin.com/jobs/view/4476867277",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-22",
+   "source": "Linkedin",
+   "company": "Omnicom Health Market Access",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4485118487",
+   "description": "Morristown, NJ, USA · nan",
+   "date": "2026-11-21",
+   "source": "Linkedin",
+   "company": "Payer Sciences",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4476219059",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "Heartbeat",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter (DTC Pharma Experience Preferred)",
+   "url": "https://www.linkedin.com/jobs/view/4475710135",
+   "description": "Chicago, IL, USA · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "EVERSANA INTOUCH",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4492753704",
+   "description": "Windsor, England, UK · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "TipTopJob",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4482460828",
+   "description": "Mumbai, Maharashtra, India · nan",
+   "date": "2026-11-19",
+   "source": "Linkedin",
+   "company": "Havas Life Mumbai",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4483696828",
+   "description": "Chicago, IL, USA · nan",
+   "date": "2026-11-18",
+   "source": "Linkedin",
+   "company": "Digitas Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Medical Copywriter I",
+   "url": "https://www.linkedin.com/jobs/view/4491870288",
+   "description": "London, England, UK · nan",
+   "date": "2026-11-18",
+   "source": "Linkedin",
+   "company": "Digitas Health LDN",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4491865486",
+   "description": "London, England, UK · nan",
+   "date": "2026-11-18",
+   "source": "Linkedin",
+   "company": "Digitas Health LDN",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4491584851",
+   "description": "Chicago, IL, USA · nan",
+   "date": "2026-11-17",
+   "source": "Linkedin",
+   "company": "Syntra Antwerpen en Vlaams Brabant (Syntra AB)",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4438356670",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-16",
+   "source": "Linkedin",
+   "company": "Digitas Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4439862295",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-14",
+   "source": "Linkedin",
+   "company": "REMEDY EDGE™ NY",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4439864249",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-13",
+   "source": "Linkedin",
+   "company": "Omnicom Precision Marketing",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter",
+   "url": "https://www.linkedin.com/jobs/view/4481151863",
+   "description": "New York, NY, USA · nan",
+   "date": "2026-11-12",
+   "source": "Linkedin",
+   "company": "Razorfish Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter – Healthcare & Life Sciences",
+   "url": "https://www.linkedin.com/jobs/view/4488526185",
+   "description": "Reading, England, UK · nan",
+   "date": "2026-11-12",
+   "source": "Linkedin",
+   "company": "Albion Rye Associates",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Copywriter - Oncology Specialization",
+   "url": "https://www.linkedin.com/jobs/view/4489033266",
+   "description": "Toronto, Ontario, Canada · nan",
+   "date": "2026-11-11",
+   "source": "Linkedin",
+   "company": "Klick",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Copywriter - Remote",
+   "url": "https://www.indeed.com/viewjob?jk=f3e95ca748c03be4",
+   "description": "Atlanta, GA, USA · **Location** Atlanta, Georgia\n\n**Position Type** Full time\n\nAt the American Cancer Society, we're working to end cancer as we know it, for everyone. Our employees and 1.3 million volunteers are raising the bar every single day. We are a culture comprised of diverse backgrounds and experience, to better serve our commun",
+   "date": "2026-12-01",
+   "source": "Indeed",
+   "company": "American Cancer Society",
+   "pay_min": 60000,
+   "pay_max": 65000,
+   "pay_period": "annual",
+   "pay_display": "$60,000–$65,000/an",
    "types": [
     "full-time"
    ],
    "locations": [
     "remote"
    ],
-   "category": "marketing",
+   "category": "writing",
    "fit_score": 48,
-   "fit_reason": "Healthcare adjacency but brand/marketing focus, not writing"
+   "fit_reason": "Full-time in-office, below pay floor, nonprofit"
   },
   {
-   "title": "Creative Designer - US Remote",
-   "url": "https://www.indeed.com/viewjob?jk=0b786b50bdc236e4",
-   "description": "Minnetonka, MN, USA · At UnitedHealthcare, we're simplifying the health care experience, creating healthier communities and removing barriers to quality care. The work you do here impacts the lives of millions of people for the better. Come build the health care system of tomorrow, making it more responsive, affordable and optimized. Ready",
-   "date": "2026-11-25",
+   "title": "Service Designer",
+   "url": "https://www.indeed.com/viewjob?jk=a07da8b96e147a74",
+   "description": "Louisville, KY, USA · **Company Description**\n\nWe are a purpose-driven organization where support teams directly impact our ability to change the lives of the people and communities we serve. Throughout our US network and global family, our services span workforce and employment, education and training, and community support. Equus Workforc",
+   "date": "2026-12-01",
    "source": "Indeed",
-   "company": "UnitedHealthcare",
-   "pay_min": 72800,
-   "pay_max": 130000,
+   "company": "Equus Workforce Solutions",
+   "pay_min": 85000,
+   "pay_max": 100000,
    "pay_period": "annual",
-   "pay_display": "$72,800–$130,000/an",
+   "pay_display": "$85,000–$100,000/an",
+   "types": [
+    "full-time"
+   ],
+   "locations": [],
+   "category": "other"
+  },
+  {
+   "title": "Art Director, Healthcare Advertising",
+   "url": "https://www.indeed.com/viewjob?jk=7c332f81df397a57",
+   "description": "Costa Mesa, CA, USA · **Art Director – Healthcare Advertising**\n\n***Work fully remote or from our Costa Mesa office (the choice is yours)!***\n\nDo you want to design and create work that will make a difference in patient's lives? The harder the problem, the more satisfying the solve? Are you interested in learning more about pharmaceutical m",
+   "date": "2026-12-01",
+   "source": "Indeed",
+   "company": "Precision AQ",
+   "pay_min": 67000,
+   "pay_max": 93000,
+   "pay_period": "annual",
+   "pay_display": "$67,000–$93,000/an",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "other"
+  },
+  {
+   "title": "Conversation Designer",
+   "url": "https://www.indeed.com/viewjob?jk=2c53c8c505f67beb",
+   "description": "Remote, USA · **About the Company:**\n\nNetomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market",
+   "date": "2026-12-01",
+   "source": "Indeed",
+   "company": "NETomi",
    "types": [
     "full-time"
    ],
@@ -594,21 +1048,40 @@
    "category": "other"
   },
   {
-   "title": "Copy Editor, Professional",
-   "url": "https://www.indeed.com/viewjob?jk=f47a7d2f786e4ead",
-   "description": "New York, NY, USA · At Morning Brew Inc., we mix what you need to know with our unique brand of wit to attract, and build real relationships with, the next generation of business leaders. We speak to them like people, ensuring they get the context and insight needed to make decisions every day. Loyalty and trust are our most valuable curr",
-   "date": "2026-11-25",
+   "title": "Art Director, Healthcare Advertising",
+   "url": "https://www.indeed.com/viewjob?jk=4b4f5f26505b8b1c",
+   "description": "Costa Mesa, CA, USA · **Art Director – Healthcare Advertising**\n\n***Work fully remote or from our Costa Mesa office (the choice is yours)!***\n\nDo you want to design and create work that will make a difference in patient's lives? The harder the problem, the more satisfying the solve? Are you interested in learning more about pharmaceutical m",
+   "date": "2026-12-01",
    "source": "Indeed",
-   "company": "Morning Brew",
-   "pay_min": 40,
-   "pay_max": 45,
-   "pay_period": "hourly",
-   "pay_display": "$40–$45/ho",
-   "types": [
-    "part-time"
+   "company": "Precision Medicine Group",
+   "pay_min": 67000,
+   "pay_max": 93000,
+   "pay_period": "annual",
+   "pay_display": "$67,000–$93,000/an",
+   "types": [],
+   "locations": [
+    "remote"
    ],
-   "locations": [],
-   "category": "writing"
+   "category": "other"
+  },
+  {
+   "title": "Senior Growth Product Manager, Lab Testing",
+   "url": "https://www.indeed.com/viewjob?jk=76ed8c984ed6f4e7",
+   "description": "Remote, USA · Analyte Health's mission is to provide easy, accessible and affordable online health care services for everyone. Everything we do focuses on helping our patients become healthier and happier. We have easy-to-use online platforms that provide fast, convenient, private and cost-effective clinical services anytime, anywhe",
+   "date": "2026-11-30",
+   "source": "Indeed",
+   "company": "Analyte Health",
+   "pay_min": 170000,
+   "pay_max": 205000,
+   "pay_period": "annual",
+   "pay_display": "$170,000–$205,000/an",
+   "types": [
+    "full-time"
+   ],
+   "locations": [
+    "remote"
+   ],
+   "category": "other"
   },
   {
    "title": "Integrated Design Strategist",
@@ -628,25 +1101,6 @@
    "category": "other"
   },
   {
-   "title": "Instructional Designer",
-   "url": "https://www.indeed.com/viewjob?jk=99cb66dde6c6cccf",
-   "description": "Remote, USA · Job Title: Instructional DesignerJob Category: TrainingTime Type: Full timeMinimum Clearance Required to Start: SecretEmployee Type: RegularPercentage of Travel Required: Up to 10%Type of Travel: Continental US\\* \\* \\*  \n\n**The Opportunity:**  \nWe are seeking an experienced Instructional Designer (consultant) to suppor",
-   "date": "2026-11-23",
-   "source": "Indeed",
-   "company": "CACI International",
-   "pay_min": 68400,
-   "pay_max": 143700,
-   "pay_period": "annual",
-   "pay_display": "$68,400–$143,700/an",
-   "types": [
-    "full-time"
-   ],
-   "locations": [
-    "remote"
-   ],
-   "category": "other"
-  },
-  {
    "title": "UX/UI Designer",
    "url": "https://www.indeed.com/viewjob?jk=d0da402d85addd6e",
    "description": "Remote, USA · The UX/UI Designer is responsible for leading end-to-end, user-centered design for healthcare SaaS applications, translating complex clinical and administrative workflows into intuitive, accessible experiences. This role drives experience strategy, partners closely with Product and Engineering to shape roadmaps, and in",
@@ -658,25 +1112,6 @@
    "pay_period": "annual",
    "pay_display": "$109,700–$183,200/an",
    "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "other"
-  },
-  {
-   "title": "Senior Instructional Designer",
-   "url": "https://www.indeed.com/viewjob?jk=ab437c933420c097",
-   "description": "Remote, USA · Job Title: Senior Instructional DesignerJob Category: TrainingTime Type: Full timeMinimum Clearance Required to Start: SecretEmployee Type: RegularPercentage of Travel Required: Up to 10%Type of Travel: Continental US\\* \\* \\*  \n\n**The Opportunity:**  \nWe are seeking an experienced Senior Instructional Designer (consult",
-   "date": "2026-11-23",
-   "source": "Indeed",
-   "company": "CACI International",
-   "pay_min": 82100,
-   "pay_max": 172400,
-   "pay_period": "annual",
-   "pay_display": "$82,100–$172,400/an",
-   "types": [
-    "full-time"
-   ],
    "locations": [
     "remote"
    ],
@@ -702,19 +1137,17 @@
    "category": "other"
   },
   {
-   "title": "Digital Marketing Analyst",
-   "url": "https://www.indeed.com/viewjob?jk=280544329567d5ef",
-   "description": "Chicago, IL, USA · Cleo is seeking a detail-oriented, analytical, and execution-focused Digital Marketing Analyst to support our digital marketing initiatives across website management, paid search, SEO, and campaign execution.\n\nThis role will help ensure our digital marketing programs launch on time, website content stays accurate and o",
+   "title": "Head of Content, B2C",
+   "url": "https://www.indeed.com/viewjob?jk=7a2ec44a703e97fb",
+   "description": "Oklahoma City, OK, USA · **Head of Content, B2C**\n\n**The Role**\n\nWe're looking for a hands-on, performance-obsessed leader to own all consumer-facing paid and earned content at Quintessa. Our paid media portfolio spends $5–8M a month today and is scaling to $10M a month. Your job is to keep the portfolio supplied with winning creative and turn",
    "date": "2026-11-19",
    "source": "Indeed",
-   "company": "Cleo (US)",
-   "pay_min": 60000,
-   "pay_max": 70000,
-   "pay_period": "annual",
-   "pay_display": "$60,000–$70,000/an",
-   "types": [],
+   "company": "McNeil LLC",
+   "types": [
+    "full-time"
+   ],
    "locations": [],
-   "category": "marketing"
+   "category": "other"
   },
   {
    "title": "Senior Digital Visual Designer (Contract)",
@@ -735,21 +1168,23 @@
    "category": "other"
   },
   {
-   "title": "Director of Brand Design",
-   "url": "https://www.indeed.com/viewjob?jk=4cb700837eea9dd0",
-   "description": "Remote, USA · **About Cardiff**\n\nCardiff lends to small businesses. Since 2004 we've funded more than $12 billion across the country, to businesses in logistics, healthcare, construction, professional services, and plenty in between. We're building our own underwriting technology, and we still answer the phone; our customers need ca",
-   "date": "2026-11-16",
+   "title": "AI Search Strategist",
+   "url": "https://www.indeed.com/viewjob?jk=4030827f039692f1",
+   "description": "Remote, USA · We’re looking for a strategist who has already made the leap from SEO to AI search and is ready to lead what comes next. You’ve run AEO and GEO programs hands-on, you know your way around at least one major AI visibility platform, and you’re fascinated by how AI is changing the way people find information.\n\nIn this rol",
+   "date": "2026-11-12",
    "source": "Indeed",
-   "company": "Cardiff",
+   "company": "terra",
+   "pay_min": 100000,
+   "pay_max": 130000,
+   "pay_period": "annual",
+   "pay_display": "$100,000–$130,000/an",
    "types": [
     "full-time"
    ],
    "locations": [
     "remote"
    ],
-   "category": "marketing",
-   "fit_score": 22,
-   "fit_reason": "Non-healthcare lending, brand design, not content writing"
+   "category": "other"
   },
   {
    "title": "Senior Brand Manager, Degree Programs",
@@ -767,23 +1202,6 @@
    ],
    "locations": [],
    "category": "marketing"
-  },
-  {
-   "title": "Sr. Graphic Designer",
-   "url": "https://www.indeed.com/viewjob?jk=c474538e7575c8d8",
-   "description": "Remote, USA · *Before reading the job post, we encourage you to watch this* *video* *about our company.* *It gives you an inside look at how we started, the team and culture that made us successful, and where we're going. It's easy to read a job post and apply, but people often wonder about the culture and whether they would fit in.",
-   "date": "2026-11-09",
-   "source": "Indeed",
-   "company": "Harrow",
-   "pay_min": 90000,
-   "pay_max": 90000,
-   "pay_period": "annual",
-   "pay_display": "Up to $90,000/an",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "other"
   },
   {
    "title": "Financial Systems Training Specialist",
@@ -858,23 +1276,6 @@
    "category": "other"
   },
   {
-   "title": "Creative Video Producer",
-   "url": "https://www.indeed.com/viewjob?jk=68725b7db6f0b70c",
-   "description": "Boston, MA, USA · **About Care Access**\n\nCare Access is working to make the future of health better for all. **With hundreds of research locations, mobile clinics, and clinicians across the globe, we bring world-class research and health services directly to communities that often face barriers to care.** We are dedicated to ensuring th",
-   "date": "2026-11-04",
-   "source": "Indeed",
-   "company": "Care Access",
-   "pay_min": 90000,
-   "pay_max": 120000,
-   "pay_period": "annual",
-   "pay_display": "$90,000–$120,000/an",
-   "types": [
-    "full-time"
-   ],
-   "locations": [],
-   "category": "other"
-  },
-  {
    "title": "Learning Experience Designer",
    "url": "https://www.indeed.com/viewjob?jk=f336e2bd5faaed8d",
    "description": "Remote, USA · Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.\n\nIn 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was str",
@@ -894,6 +1295,23 @@
    "category": "other"
   },
   {
+   "title": "Creative Video Producer",
+   "url": "https://www.indeed.com/viewjob?jk=68725b7db6f0b70c",
+   "description": "Boston, MA, USA · **About Care Access**\n\nCare Access is working to make the future of health better for all. **With hundreds of research locations, mobile clinics, and clinicians across the globe, we bring world-class research and health services directly to communities that often face barriers to care.** We are dedicated to ensuring th",
+   "date": "2026-11-04",
+   "source": "Indeed",
+   "company": "Care Access",
+   "pay_min": 90000,
+   "pay_max": 120000,
+   "pay_period": "annual",
+   "pay_display": "$90,000–$120,000/an",
+   "types": [
+    "full-time"
+   ],
+   "locations": [],
+   "category": "other"
+  },
+  {
    "title": "Atlassian Instructional Designer Level III",
    "url": "https://www.indeed.com/viewjob?jk=46a635bbd6319c85",
    "description": "Remote, USA · Overview:\n\nLMI is seeking an Instructional Designer at the Level III level to develop accessible, effective learning experiences supporting Department of Veterans Affairs (VA) Agile practices and Atlassian Cloud adoption. This role combines learning strategy, curriculum design, digital content development, and performa",
@@ -909,6 +1327,105 @@
     "remote"
    ],
    "category": "other"
+  },
+  {
+   "title": "Content Design",
+   "url": "https://www.linkedin.com/jobs/view/4489103627",
+   "description": "The Home, UK · nan",
+   "date": "2026-12-01",
+   "source": "Linkedin",
+   "company": "Kainos",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Content Design",
+   "url": "https://www.linkedin.com/jobs/view/4489117012",
+   "description": "Belfast, Northern Ireland, UK · nan",
+   "date": "2026-11-30",
+   "source": "Linkedin",
+   "company": "Kainos",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Content Designer",
+   "url": "https://www.linkedin.com/jobs/view/4492997467",
+   "description": "USA · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "Virta Health",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Content Strategist",
+   "url": "https://www.linkedin.com/jobs/view/4492956111",
+   "description": "Chicago, IL, USA · nan",
+   "date": "2026-11-20",
+   "source": "Linkedin",
+   "company": "NOCD",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Staff Content Designer - Patient Experience",
+   "url": "https://www.linkedin.com/jobs/view/4483745909",
+   "description": "Columbus, OH, USA · nan",
+   "date": "2026-11-17",
+   "source": "Linkedin",
+   "company": "Gifthealth",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior UX Content Strategist",
+   "url": "https://www.linkedin.com/jobs/view/4489888824",
+   "description": "San Diego, CA, USA · nan",
+   "date": "2026-11-14",
+   "source": "Linkedin",
+   "company": "Insulet Corporation",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior UX Content Strategist",
+   "url": "https://www.linkedin.com/jobs/view/4489886788",
+   "description": "Acton, MA, USA · nan",
+   "date": "2026-11-14",
+   "source": "Linkedin",
+   "company": "Insulet Corporation",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Sr UX Content Designer",
+   "url": "https://www.linkedin.com/jobs/view/4454916134",
+   "description": "USA · nan",
+   "date": "2026-11-13",
+   "source": "Linkedin",
+   "company": "HealthEquity",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Junior Content Designer",
+   "url": "https://www.linkedin.com/jobs/view/4487685642",
+   "description": "London Area, UK · nan",
+   "date": "2026-11-09",
+   "source": "Linkedin",
+   "company": "UK Health Security Agency",
+   "types": [],
+   "locations": [],
+   "category": "writing"
   },
   {
    "title": "Senior Copywriter",
@@ -956,217 +1473,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 18,
-   "fit_reason": "DevOps technical writing, non-healthcare, not health content"
-  },
-  {
-   "title": "UX Writer",
-   "url": "https://www.linkedin.com/jobs/view/4495883778",
-   "description": "Lima, Peru · nan",
-   "date": "2026-11-27",
-   "source": "Linkedin",
-   "company": "Solera",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer",
-   "url": "https://www.linkedin.com/jobs/view/4494626190",
-   "description": "Brussels Metropolitan Area · nan",
-   "date": "2026-11-25",
-   "source": "Linkedin",
-   "company": "Keytrade Bank",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer II - Organic Marketing",
-   "url": "https://www.linkedin.com/jobs/view/4461224039",
-   "description": "Amsterdam, North Holland, Netherlands · nan",
-   "date": "2026-11-25",
-   "source": "Linkedin",
-   "company": "Booking.com",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer – Product",
-   "url": "https://www.linkedin.com/jobs/view/4458355815",
-   "description": "Jakarta, Indonesia · nan",
-   "date": "2026-11-23",
-   "source": "Linkedin",
-   "company": "Shopee",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior User Experience Copywriter",
-   "url": "https://www.linkedin.com/jobs/view/4477853426",
-   "description": "Los Angeles, CA, USA · nan",
-   "date": "2026-11-22",
-   "source": "Linkedin",
-   "company": "Thrive Market",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer (Japan)",
-   "url": "https://www.linkedin.com/jobs/view/4485115632",
-   "description": "Seoul, Seoul, South Korea · nan",
-   "date": "2026-11-21",
-   "source": "Linkedin",
-   "company": "Toss",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior UX Writer (d/f/m)",
-   "url": "https://www.linkedin.com/jobs/view/4492963767",
-   "description": "Berlin, Berlin, Germany · nan",
-   "date": "2026-11-20",
-   "source": "Linkedin",
-   "company": "DEPT®",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior UX Writer (d/f/m)",
-   "url": "https://www.linkedin.com/jobs/view/4492956871",
-   "description": "Hamburg, Hamburg, Germany · nan",
-   "date": "2026-11-20",
-   "source": "Linkedin",
-   "company": "DEPT®",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Staff Content Designer, Investing",
-   "url": "https://www.linkedin.com/jobs/view/4465586070",
-   "description": "New York, NY, USA · nan",
-   "date": "2026-11-19",
-   "source": "Linkedin",
-   "company": "Wealthsimple",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer (French/German) (w/m/d)",
-   "url": "https://www.linkedin.com/jobs/view/4491399268",
-   "description": "Zurich, Zurich, Switzerland · nan",
-   "date": "2026-11-19",
-   "source": "Linkedin",
-   "company": "Digitec Galaxus AG",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior UX Writer",
-   "url": "https://www.linkedin.com/jobs/view/4488379751",
-   "description": "England, UK · nan",
-   "date": "2026-11-13",
-   "source": "Linkedin",
-   "company": "Tide",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer - Vice President",
-   "url": "https://www.linkedin.com/jobs/view/4472756401",
-   "description": "Salt Lake City, UT, USA · nan",
-   "date": "2026-11-11",
-   "source": "Linkedin",
-   "company": "iCapital",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer",
-   "url": "https://www.linkedin.com/jobs/view/4489410892",
-   "description": "Jakarta Metropolitan Area · nan",
-   "date": "2026-11-10",
-   "source": "Linkedin",
-   "company": "Kredivo Group",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer - Vice President",
-   "url": "https://www.linkedin.com/jobs/view/4489652473",
-   "description": "New York, NY, USA · nan",
-   "date": "2026-11-10",
-   "source": "Linkedin",
-   "company": "iCapital",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "UX Writer",
-   "url": "https://www.linkedin.com/jobs/view/4487428692",
-   "description": "Jakarta Metropolitan Area · nan",
-   "date": "2026-11-10",
-   "source": "Linkedin",
-   "company": "FinAccel",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Nuuly Jr UX Content Strategist",
-   "url": "https://www.linkedin.com/jobs/view/4487976787",
-   "description": "Philadelphia, PA, USA · nan",
-   "date": "2026-11-10",
-   "source": "Linkedin",
-   "company": "Nuuly",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Product Writer",
-   "url": "https://www.linkedin.com/jobs/view/4483589830",
-   "description": "Washington, DC, USA · nan",
-   "date": "2026-11-06",
-   "source": "Linkedin",
-   "company": "Accenture Federal Services",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Product Content Storyteller",
-   "url": "https://www.linkedin.com/jobs/view/4486887832",
-   "description": "Greater Leeds Area · nan",
-   "date": "2026-11-03",
-   "source": "Linkedin",
-   "company": "Limere",
-   "types": [],
-   "locations": [],
-   "category": "other"
-  },
-  {
-   "title": "User Experience Writer",
-   "url": "https://www.linkedin.com/jobs/view/4485749315",
-   "description": "Mississauga, Ontario, Canada · nan",
-   "date": "2026-11-02",
-   "source": "Linkedin",
-   "company": "Cella",
-   "types": [],
-   "locations": [],
-   "category": "writing"
+   "fit_score": 15,
+   "fit_reason": "DevOps tech writing, non-health, full-time in-office equivalent"
   },
   {
    "title": "Technical Writer",
@@ -1186,6 +1494,17 @@
    "date": "2026-11-30",
    "source": "Linkedin",
    "company": "Siemens Healthineers",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Technical Writer (m/w/d) - Jobbird.com",
+   "url": "https://www.linkedin.com/jobs/view/4495946400",
+   "description": "Eberhardzell, Baden-Württemberg, Germany · nan",
+   "date": "2026-11-30",
+   "source": "Linkedin",
+   "company": "Jobster",
    "types": [],
    "locations": [],
    "category": "writing"
@@ -1219,17 +1538,6 @@
    "date": "2026-11-24",
    "source": "Linkedin",
    "company": "Axle",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Technical Writer I",
-   "url": "https://www.linkedin.com/jobs/view/4494755152",
-   "description": "Irvine, CA, USA · nan",
-   "date": "2026-11-24",
-   "source": "Linkedin",
-   "company": "B. Braun Medical Inc. (US)",
    "types": [],
    "locations": [],
    "category": "writing"
@@ -1291,7 +1599,7 @@
    "locations": [],
    "category": "writing",
    "fit_score": 42,
-   "fit_reason": "Freelance SEO content, non-health, language-specific, weak fit"
+   "fit_reason": "SEO content, generalist firm, freelance but non-health focus"
   },
   {
    "title": "Freelance SEO Content Writer – Italian",
@@ -1306,7 +1614,7 @@
    "locations": [],
    "category": "writing",
    "fit_score": 42,
-   "fit_reason": "Freelance SEO content, non-health, language-specific, weak fit"
+   "fit_reason": "SEO content, generalist firm, freelance but non-health focus"
   },
   {
    "title": "Freelance SEO Content Writer – Dutch",
@@ -1321,13 +1629,24 @@
    "locations": [],
    "category": "writing",
    "fit_score": 28,
-   "fit_reason": "Generic SEO content writing, no health focus"
+   "fit_reason": "Generic SEO content, non-health, language-specific"
   },
   {
    "title": "Content Writer – Eastern Canada",
    "url": "https://jobicy.com/jobs/154416-content-writer-eastern-canada",
    "description": "Brafton is one of the world’s leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider “marketing...",
    "date": "2026-11-02",
+   "source": "Jobicy — Content",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Associate Medical Writer, Market Access",
+   "url": "https://jobicy.com/jobs/165143-associate-medical-writer-market-access",
+   "description": "Position Summary: The Associate Medical Writer will aid and support to the Clinical Services team on aspects of writing, revising, and annotating promotional medical content. This role will also assist...",
+   "date": "2026-12-01",
    "source": "Jobicy — Content",
    "company": "",
    "types": [],
@@ -1481,7 +1800,29 @@
    "locations": [],
    "category": "writing",
    "fit_score": 35,
-   "fit_reason": "Science writing but AI/tech, not healthcare"
+   "fit_reason": "Science writing but AI-focused, not healthcare"
+  },
+  {
+   "title": "Director of Demand Generation",
+   "url": "https://jobicy.com/jobs/165235-director-of-demand-generation-4",
+   "description": "Who we are Help Scout started in 2011 with a simple premise: support software should treat customers like people, not tickets. 3+ billion conversations later, more than 10,000 companies use...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Content",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Head of Trust & Safety",
+   "url": "https://jobicy.com/jobs/165072-head-of-trust-safety",
+   "description": "WHO WE ARE: MagicSchool is the premier generative AI platform for teachers. We’re just over 2 years old, and more than 7 million teachers from all over the world have...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Content",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
   },
   {
    "title": "Associate Director, Music Policy, Spotify for Artists",
@@ -1538,7 +1879,9 @@
    "locations": [
     "remote"
    ],
-   "category": "writing"
+   "category": "writing",
+   "fit_score": 5,
+   "fit_reason": "Pet care design role, unrelated to healthcare content"
   },
   {
    "title": "B2B & Brand Social Media Senior Manager (US)",
@@ -1585,8 +1928,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 15,
-   "fit_reason": "Permanent role, non-health, tech focus only"
+   "fit_score": 25,
+   "fit_reason": "AI/tech editor, non-health, permanent full-time role"
   },
   {
    "title": "Social Media Manager",
@@ -1710,8 +2053,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 12,
-   "fit_reason": "Pet care marketplace, design focus, non-health"
+   "fit_score": 8,
+   "fit_reason": "Pet care marketing design, unrelated to healthcare"
   },
   {
    "title": "Sr. Product Marketing Manager, Enterprise",
@@ -1769,8 +2112,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 8,
-   "fit_reason": "Payments platform, marketing engineer, non-health sector"
+   "fit_score": 10,
+   "fit_reason": "Marketing/payouts platform, sales-adjacent, non-health"
   },
   {
    "title": "Product Marketing",
@@ -1778,6 +2121,149 @@
    "description": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the...",
    "date": "2026-11-01",
    "source": "Jobicy — Content",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Staff Product Engineer, Client Marketing – US",
+   "url": "https://jobicy.com/jobs/165325-staff-product-engineer-client-marketing-us",
+   "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we’re a Series C company that has hit $100M in...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Staff Product Engineer, Client Marketing – CANADA",
+   "url": "https://jobicy.com/jobs/165317-staff-product-engineer-client-marketing-canada",
+   "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we’re a Series C company that has hit $100M in...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Principal, Life Sciences Solutions Marketing",
+   "url": "https://jobicy.com/jobs/165252-principal-life-sciences-solutions-marketing",
+   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Product Marketing Lead",
+   "url": "https://jobicy.com/jobs/165187-product-marketing-lead-6",
+   "description": "What we’re doing Owning a home is a foundational part of building financial security and wealth in America. However, the tools and technology that support homeownership are antiquated, dependent on...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Vice President, Growth Marketing",
+   "url": "https://jobicy.com/jobs/165184-vice-president-growth-marketing",
+   "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Lifecycle Marketing Manager",
+   "url": "https://jobicy.com/jobs/165176-senior-lifecycle-marketing-manager-5",
+   "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Associate Project Manager, Market Access Marketing",
+   "url": "https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing",
+   "description": "Do you believe the best ideas happen when people work together? We’re looking for a Rhythm Coordinator who turns meetings into momentum and transforms diverse perspectives into shared success. If...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Field Marketing Manager – Central and Pacific",
+   "url": "https://jobicy.com/jobs/158250-senior-field-marketing-manager-central-and-pacific",
+   "description": "What you’ll be part of Garner is on a mission to transform the U.S. healthcare system — and we’re the only proven player doing exactly that. We partner with employers...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Marketing Strategist",
+   "url": "https://jobicy.com/jobs/158204-senior-marketing-strategist",
+   "description": "Company Overview LevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies,...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Core Product Marketing Manager",
+   "url": "https://jobicy.com/jobs/158227-senior-core-product-marketing-manager",
+   "description": "We are seeking a Senior Product Marketing Manager to join our Product Marketing team. This role owns the go-to-market (GTM) strategy for one or more products within the Articulate platform,...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Growth Marketing Manager, Paid Social",
+   "url": "https://jobicy.com/jobs/158240-growth-marketing-manager-paid-social",
+   "description": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Marketing Engineer I",
+   "url": "https://jobicy.com/jobs/158134-marketing-engineer-i",
+   "description": "About the Team An instrumental part of GOAT Group, the Marketing team oversees a wide range of activities, which aim to build awareness, consideration and loyalty for our brands. As...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Marketing",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Medical Marketing Manager",
+   "url": "https://jobicy.com/jobs/164968-medical-marketing-manager",
+   "description": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise....",
+   "date": "2026-11-30",
+   "source": "Jobicy — Marketing",
    "company": "",
    "types": [],
    "locations": [],
@@ -1828,8 +2314,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Observability platform, product marketing, non-health tech"
+   "fit_score": 12,
+   "fit_reason": "Product marketing, observability platform, non-health, sales focus"
   },
   {
    "title": "Lifecycle Marketing Automation Specialist",
@@ -1898,8 +2384,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Observability platform, product marketing, non-health tech"
+   "fit_score": 12,
+   "fit_reason": "Product marketing, observability platform, non-health, sales focus"
   },
   {
    "title": "Senior Product Marketing Manager | Spain | Remote",
@@ -1913,8 +2399,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Observability platform, product marketing, non-health tech"
+   "fit_score": 12,
+   "fit_reason": "Product marketing, observability platform, non-health, sales focus"
   },
   {
    "title": "Senior Product Marketing Manager | Ireland | Remote",
@@ -1928,8 +2414,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Observability platform, product marketing, non-health tech"
+   "fit_score": 12,
+   "fit_reason": "Product marketing, observability platform, non-health, sales focus"
   },
   {
    "title": "Senior Product Marketing Manager | Germany | Remote",
@@ -1942,9 +2428,7 @@
    "locations": [
     "remote"
    ],
-   "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Observability platform, product marketing, non-health tech"
+   "category": "marketing"
   },
   {
    "title": "Sr Technical Marketing Manager – Alliances & Competitive Strategy",
@@ -2147,8 +2631,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Privacy company, paid marketing sales focus"
+   "fit_score": 15,
+   "fit_reason": "Paid marketing role, non-health, sales-focused"
   },
   {
    "title": "Senior Field Marketing Manager – North",
@@ -2184,8 +2668,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 12,
-   "fit_reason": "Technical marketing engineer, observability, non-health sector"
+   "fit_score": 20,
+   "fit_reason": "Technical marketing, non-health, not writing-focused"
   },
   {
    "title": "Principal Technical Marketing Engineer | Sweden | Remote",
@@ -2199,8 +2683,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Non-health tech marketing, not writing-focused"
+   "fit_score": 20,
+   "fit_reason": "Technical marketing, non-health, not writing-focused"
   },
   {
    "title": "Principal Technical Marketing Engineer | Spain | Remote",
@@ -2214,8 +2698,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Non-health tech marketing, not writing-focused"
+   "fit_score": 20,
+   "fit_reason": "Technical marketing, non-health, not writing-focused"
   },
   {
    "title": "Principal Technical Marketing Engineer | Ireland | Remote",
@@ -2229,8 +2713,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Non-health tech marketing, not writing-focused"
+   "fit_score": 20,
+   "fit_reason": "Technical marketing, non-health, not writing-focused"
   },
   {
    "title": "Principal Technical Marketing Engineer | Germany | Remote",
@@ -2244,8 +2728,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Non-health tech marketing, not writing-focused"
+   "fit_score": 20,
+   "fit_reason": "Technical marketing, non-health, not writing-focused"
   },
   {
    "title": "EMEA Marketing Manager",
@@ -2556,8 +3040,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 8,
-   "fit_reason": "Performance marketing, sales-focused, not content"
+   "fit_score": 10,
+   "fit_reason": "Performance marketing, sales-focused, non-health"
   },
   {
    "title": "Growth Marketing Specialist (100% Remote – Chicago Area Preferred)",
@@ -2572,18 +3056,7 @@
    ],
    "category": "marketing",
    "fit_score": 10,
-   "fit_reason": "Growth marketing, sales-focused, not content"
-  },
-  {
-   "title": "Senior Manager of Marketing Operations",
-   "url": "https://jobicy.com/jobs/156401-senior-manager-of-marketing-operations",
-   "description": "Proof is the world’s first identity-assured transaction management platform and we are on a mission to digitize trust for all of life’s most critical transactions. Developed by the same market...",
-   "date": "2026-11-22",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
+   "fit_reason": "Growth marketing, sales-focused, non-health"
   },
   {
    "title": "Director of Product Marketing",
@@ -2696,8 +3169,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 48,
-   "fit_reason": "Healthcare company but product marketing role"
+   "fit_score": 72,
+   "fit_reason": "Healthcare platform, marketing but remote; some content strategy"
   },
   {
    "title": "Performance Marketing Manager",
@@ -2756,7 +3229,7 @@
    ],
    "category": "marketing",
    "fit_score": 12,
-   "fit_reason": "Paid media marketing, not content writing"
+   "fit_reason": "Performance marketing, sales-focused, non-health"
   },
   {
    "title": "Account Based Marketing (ABM) Manager",
@@ -2847,8 +3320,8 @@
    ],
    "locations": [],
    "category": "writing",
-   "fit_score": 22,
-   "fit_reason": "Translation/UI copy, no health or strategy"
+   "fit_score": 25,
+   "fit_reason": "Translation/UI work, tech-focused, not health content"
   },
   {
    "title": "B2B Marketing Manager (ASEAN)",
@@ -2873,8 +3346,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Content marketing strategy, remote, strong fit"
+   "fit_score": 35,
+   "fit_reason": "Generic marketing content, not healthcare-focused"
   },
   {
    "title": "Director of Product Growth & Digital Marketing",
@@ -2888,24 +3361,13 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 18,
-   "fit_reason": "Product growth marketing, sales-focused, not writing"
+   "fit_score": 28,
+   "fit_reason": "Sales/marketing growth role, not content writing"
   },
   {
    "title": "Growth Marketing Manager",
    "url": "https://jobicy.com/jobs/162999-growth-marketing-manager-7",
    "description": "Summary of the Role: Maze is a well-funded Series A startup using AI agents to fix vulnerability management for enterprise security teams. We’re hiring a Growth Marketing Manager to own...",
-   "date": "2026-11-17",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Field Marketing Manager",
-   "url": "https://jobicy.com/jobs/155570-field-marketing-manager",
-   "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every...",
    "date": "2026-11-17",
    "source": "Jobicy — Marketing",
    "company": "",
@@ -2925,8 +3387,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 25,
-   "fit_reason": "Digital marketing analyst, not healthcare content writing"
+   "fit_score": 32,
+   "fit_reason": "Digital marketing analyst, not healthcare or content"
   },
   {
    "title": "Director, Growth Marketing",
@@ -3161,7 +3623,7 @@
    ],
    "category": "marketing",
    "fit_score": 15,
-   "fit_reason": "Cybersecurity field marketing, sales-focused, not healthcare"
+   "fit_reason": "Cybersecurity field marketing, not healthcare"
   },
   {
    "title": "Content Marketing Manager",
@@ -3186,8 +3648,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 20,
-   "fit_reason": "Product marketing for non-health tech, sales-oriented"
+   "fit_score": 18,
+   "fit_reason": "Product marketing non-health, not writing/strategy focus"
   },
   {
    "title": "Influencer Marketing Coordinator (Canada Bilingual French/ English)",
@@ -3432,8 +3894,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 15,
-   "fit_reason": "Cybersecurity field marketing, sales-focused, not healthcare"
+   "fit_score": 12,
+   "fit_reason": "Cybersecurity field marketing, not healthcare content"
   },
   {
    "title": "Developer Content Marketing Manager",
@@ -3460,8 +3922,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 18,
-   "fit_reason": "Growth marketing for search engine, not healthcare"
+   "fit_score": 20,
+   "fit_reason": "Tech growth marketing, not healthcare or writing"
   },
   {
    "title": "Marketing Manager",
@@ -3717,8 +4179,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 22,
-   "fit_reason": "Product marketing director, non-health tech, sales focus"
+   "fit_score": 25,
+   "fit_reason": "Product marketing director, non-health tech company"
   },
   {
    "title": "Field Marketing Manager, AMER",
@@ -3732,8 +4194,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 20,
-   "fit_reason": "Field marketing manager, non-health tech, sales-focused"
+   "fit_score": 22,
+   "fit_reason": "Field marketing manager, not content/writing role"
   },
   {
    "title": "Growth Marketing Manager, AI & Paid Programs",
@@ -3756,131 +4218,6 @@
    "types": [],
    "locations": [],
    "category": "marketing"
-  },
-  {
-   "title": "English to Bosnian (Cyrillic) Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/159217-english-to-bosnian-cyrillic-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "English to Armenian Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/159215-english-to-armenian-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "English to Uzbek (Cyrillic) Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/159101-english-to-uzbek-cyrillic-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Product Marketing Manager",
-   "url": "https://jobicy.com/jobs/159050-product-marketing-manager-6",
-   "description": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world’s largest enterprises...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Field Marketing Manager – West",
-   "url": "https://jobicy.com/jobs/154590-field-marketing-manager-west",
-   "description": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Field Marketing Coordinator",
-   "url": "https://jobicy.com/jobs/154537-field-marketing-coordinator",
-   "description": "About the Role We’re hiring a Field Marketing Coordinator to help build and execute NetBox Labs’ field marketing, event, and partner marketing programs. This is a great opportunity for someone...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Marketing Operations Specialist",
-   "url": "https://jobicy.com/jobs/152464-marketing-operations-specialist-2",
-   "description": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of...",
-   "date": "2026-11-05",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-04",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "English to Lao Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-04",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
-   "url": "https://jobicy.com/jobs/158978-english-to-kyrgyz-review-lead-for-ui-marketing-product-content",
-   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
-   "date": "2026-11-04",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Senior Marketing Manager – Japan (Contract)",
-   "url": "https://jobicy.com/jobs/158971-senior-marketing-manager-japan-contract",
-   "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded...",
-   "date": "2026-11-04",
-   "source": "Jobicy — Marketing",
-   "company": "",
-   "types": [
-    "contract"
-   ],
-   "locations": [],
-   "category": "marketing",
-   "fit_score": 15,
-   "fit_reason": "Marketing manager role, sales-adjacent, non-health"
   },
   {
    "title": "Conceptual Copywriter",
@@ -3960,8 +4297,63 @@
    ],
    "locations": [],
    "category": "writing",
-   "fit_score": 12,
-   "fit_reason": "Video editing, not writing/content strategy"
+   "fit_score": 15,
+   "fit_reason": "Video editing, education tech, not writing"
+  },
+  {
+   "title": "3D Animator",
+   "url": "https://jobicy.com/jobs/165271-3d-animator",
+   "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Engineering Productivity Engineer",
+   "url": "https://jobicy.com/jobs/165136-engineering-productivity-engineer",
+   "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Japanese Multimedia Content Reviewer (Music)",
+   "url": "https://jobicy.com/jobs/165114-japanese-multimedia-content-reviewer-music",
+   "description": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
+   "url": "https://jobicy.com/jobs/165113-japanese-multimedia-content-reviewer-apps-gaming",
+   "description": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Developer Relations Engineer",
+   "url": "https://jobicy.com/jobs/152060-developer-relations-engineer-2",
+   "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
   },
   {
    "title": "Project Sceptrum – Multilingual AI Coding Evaluation Specialist – Korean",
@@ -4228,8 +4620,8 @@
    ],
    "locations": [],
    "category": "writing",
-   "fit_score": 25,
-   "fit_reason": "Sports content strategy, no health context"
+   "fit_score": 20,
+   "fit_reason": "Sports media content, no health relevance"
   },
   {
    "title": "Content Creator",
@@ -4410,8 +4802,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 10,
-   "fit_reason": "Math education teacher, not healthcare communications"
+   "fit_score": 8,
+   "fit_reason": "Math education, not healthcare or communications"
   },
   {
    "title": "Product Designer – Content Solutions",
@@ -4425,8 +4817,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 35,
-   "fit_reason": "Content-focused design role, but non-healthcare context"
+   "fit_score": 25,
+   "fit_reason": "Product design, not healthcare writing/content"
   },
   {
    "title": "Contract Senior Content Designer",
@@ -4442,8 +4834,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 45,
-   "fit_reason": "Content design relevant, but no health context stated"
+   "fit_score": 65,
+   "fit_reason": "Content design remote role, unclear if health-focused"
   },
   {
    "title": "Senior Paid Search Specialist",
@@ -4468,8 +4860,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 30,
-   "fit_reason": "Content design for publishing, not healthcare sector"
+   "fit_score": 15,
+   "fit_reason": "Publishing industry, not healthcare, design role"
   },
   {
    "title": "Senior Creative Strategist (DTC / eCommerce)",
@@ -4550,7 +4942,7 @@
    ],
    "category": "writing",
    "fit_score": 5,
-   "fit_reason": "Engineering role, non-health, not writing"
+   "fit_reason": "Engineering role, publishing, not healthcare"
   },
   {
    "title": "AI Engineer – Remote Europe",
@@ -4565,7 +4957,7 @@
    ],
    "category": "writing",
    "fit_score": 5,
-   "fit_reason": "AI engineering role, non-health, not writing"
+   "fit_reason": "AI engineering, publishing, not content/writing"
   },
   {
    "title": "Reporter",
@@ -4634,8 +5026,8 @@
    ],
    "locations": [],
    "category": "writing",
-   "fit_score": 62,
-   "fit_reason": "Content strategy contract but EdTech not health"
+   "fit_score": 52,
+   "fit_reason": "Content strategy contract but education/edtech focus"
   },
   {
    "title": "Senior Social Media Manager",
@@ -4946,6 +5338,28 @@
    "category": "writing"
   },
   {
+   "title": "English to Bosnian (Cyrillic) Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/159217-english-to-bosnian-cyrillic-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-05",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "English to Armenian Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/159215-english-to-armenian-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-05",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
    "title": "Senior Product Designer – Visual Craft & AI",
    "url": "https://jobicy.com/jobs/159175-senior-product-designer-visual-craft-ai",
    "description": "Designed by creative professionals, for creative professionals Envato is an all-in-one creative asset toolkit built to help creative professionals thrive. We bring together world-class creative assets and AI tools to...",
@@ -4966,6 +5380,50 @@
    "types": [],
    "locations": [],
    "category": "writing"
+  },
+  {
+   "title": "English to Uzbek (Cyrillic) Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/159101-english-to-uzbek-cyrillic-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-05",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-04",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "English to Lao Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-04",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
+   "url": "https://jobicy.com/jobs/158978-english-to-kyrgyz-review-lead-for-ui-marketing-product-content",
+   "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including...",
+   "date": "2026-11-04",
+   "source": "Jobicy — Editor",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
   },
   {
    "title": "English to Korean linguist for Patent",
@@ -5015,7 +5473,7 @@
    ],
    "category": "writing",
    "fit_score": 8,
-   "fit_reason": "Below pay floor, not writing/content work"
+   "fit_reason": "AI data review, well below hourly floor, non-writing"
   },
   {
    "title": "Developer Relations Engineer (New York, NY)",
@@ -5096,18 +5554,7 @@
    "locations": [],
    "category": "writing",
    "fit_score": 18,
-   "fit_reason": "Transcription specialist, not writing/content strategy"
-  },
-  {
-   "title": "Developer Relations Engineer",
-   "url": "https://jobicy.com/jobs/152060-developer-relations-engineer-2",
-   "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All...",
-   "date": "2026-10-30",
-   "source": "Jobicy — Editor",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
+   "fit_reason": "Transcription/subtitling, AI voice tech, not health"
   },
   {
    "title": "Enterprise Sales Director, Healthcare",
@@ -5147,6 +5594,512 @@
    "url": "https://jobicy.com/jobs/154435-enterprise-sales-director-majors-healthcare",
    "description": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world’s biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank...",
    "date": "2026-11-02",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Enterprise Strategy Director – 340B Solutions",
+   "url": "https://jobicy.com/jobs/165313-enterprise-strategy-director-340b-solutions",
+   "description": "Remote, US Global Sales – Regular Full-Time / Remote Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [
+    "full-time"
+   ],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 35,
+   "fit_reason": "Healthcare adjacent but sales-focused, full-time"
+  },
+  {
+   "title": "Study Start-Up Specialist",
+   "url": "https://jobicy.com/jobs/165260-study-start-up-specialist",
+   "description": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Associate, Network Operations",
+   "url": "https://jobicy.com/jobs/165256-senior-associate-network-operations",
+   "description": "Maven Clinic is the world’s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Customer Success Partner (US, Remote)",
+   "url": "https://jobicy.com/jobs/165255-customer-success-partner-us-remote",
+   "description": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 55,
+   "fit_reason": "Healthcare company but customer success role"
+  },
+  {
+   "title": "Resolution Response Specialist",
+   "url": "https://jobicy.com/jobs/165250-resolution-response-specialist",
+   "description": "Maven Clinic is the world’s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Mental Health Therapist",
+   "url": "https://jobicy.com/jobs/165247-mental-health-therapist",
+   "description": "Are you looking for a career that aligns your passion and values with your purpose? Then we are looking for you! At Valera Health we are at the forefront of...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Member Services Senior Associate",
+   "url": "https://jobicy.com/jobs/165243-member-services-senior-associate",
+   "description": "Maven Clinic is the world’s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Creative Manager (US, Remote)",
+   "url": "https://jobicy.com/jobs/165242-creative-manager-us-remote",
+   "description": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 72,
+   "fit_reason": "Healthcare, creative/content, remote, good fit"
+  },
+  {
+   "title": "Senior Security Sales Engineer",
+   "url": "https://jobicy.com/jobs/165241-senior-security-sales-engineer",
+   "description": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Manager, Payments & Reconciliation",
+   "url": "https://jobicy.com/jobs/165233-manager-payments-reconciliation",
+   "description": "Maven Clinic is the world’s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Developer Advocate, OpenTelemetry",
+   "url": "https://jobicy.com/jobs/165230-senior-developer-advocate-opentelemetry",
+   "description": "Developer Advocates at Datadog are engineers who share their expertise with practitioners across the community, customers and non-customers alike. Our Senior Developer Advocates are technical leaders and mentors who own...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Associate Mental Health Therapist",
+   "url": "https://jobicy.com/jobs/165229-associate-mental-health-therapist",
+   "description": "Are you looking for a career that aligns your passion and values with your purpose? Then we are looking for you! At Valera Health we are at the forefront of...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Public Sector Partnerships – Australia",
+   "url": "https://jobicy.com/jobs/165225-public-sector-partnerships-australia-2",
+   "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Head of B2B Sales",
+   "url": "https://jobicy.com/jobs/165166-head-of-b2b-sales",
+   "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Engagement Manager, CX Center of Excellence",
+   "url": "https://jobicy.com/jobs/165162-engagement-manager-cx-center-of-excellence",
+   "description": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Data Analyst, Network Analytics",
+   "url": "https://jobicy.com/jobs/165157-data-analyst-network-analytics",
+   "description": "Your Quest: Help make a big difference in healthcare access At Quest Analytics our team members can fulfill their quest to work in an innovative, collaborative, challenging and flexible environment...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Sr. Customer Success Manager",
+   "url": "https://jobicy.com/jobs/165155-sr-customer-success-manager-12",
+   "description": "Reporting to the Director, Customer Success, the Senior Customer Success Manager is responsible for managing and providing world-class partnerships to their clients and ensuring they are optimizing the use and...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Clinical Research Associate II",
+   "url": "https://jobicy.com/jobs/165154-clinical-research-associate-ii-3",
+   "description": "Precision for Medicine is not your typical CRO. We are passionate about cultivating our culture and are proud to share extremely high CRA retention rates compared to industry averages. CRAs...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Associate Research Scientist, Real World Evidence",
+   "url": "https://jobicy.com/jobs/165149-associate-research-scientist-real-world-evidence-2",
+   "description": "Associate Research Scientist – RWE Are you looking to work with a dynamic team of industry leading professionals in the HEOR space? Is your passion leading Real World Evidence studies...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Scaled Customer Engagement Manager (9-month contract)",
+   "url": "https://jobicy.com/jobs/165148-scaled-customer-engagement-manager-9-month-contract",
+   "description": "Scaled Customer Engagement (SCE) is a small, high-impact team within Digital Customer Success that delivers one-to-many engagements for PointClickCare customers across all our market segments in Senior Care and Acute...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [
+    "contract"
+   ],
+   "locations": [],
+   "category": "writing",
+   "fit_score": 68,
+   "fit_reason": "Healthcare (senior care/acute), customer engagement, contract role"
+  },
+  {
+   "title": "Principal Solutions Analyst",
+   "url": "https://jobicy.com/jobs/165145-principal-solutions-analyst",
+   "description": "11am to 8pm EST shift required Position Summary: In this role you will use your technical expertise to provide support for your cloud-based healthcare solutions customer support team. As their highest...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Product Manager, Server Experience & Fulfillment (Canada)",
+   "url": "https://jobicy.com/jobs/165123-product-manager-server-experience-fulfillment-canada",
+   "description": "LOCATION: Remote anywhere in Canada About Proof Proof is the service-of-process marketplace modernizing how legal documents move through the real world. 10,000 law firms, from small practices to the AmLaw...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 20,
+   "fit_reason": "Legal tech PM, not healthcare or writing"
+  },
+  {
+   "title": "Sr Director of Partnerships",
+   "url": "https://jobicy.com/jobs/165098-sr-director-of-partnerships",
+   "description": "Obsidian Security is a global leader in cyber security protecting the SaaS and non-human identity layer modern enterprises run on — from Salesforce and Snowflake to the AI agents now...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Staff Industrial Designer",
+   "url": "https://jobicy.com/jobs/158195-staff-industrial-designer",
+   "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Staff Graphic Designer, Print & Packaging",
+   "url": "https://jobicy.com/jobs/158189-staff-graphic-designer-print-packaging",
+   "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "District of Columbia (DC) Remote Mental Health Licensed Therapist, 1099 Contractor",
+   "url": "https://jobicy.com/jobs/158138-district-of-columbia-dc-remote-mental-health-licensed-therapist-1099-contractor-2",
+   "description": "About the Remote Licensed Therapist (1099 Contractor) role at Headspace: Headspace is currently seeking part-time, independently licensed contractor DC therapist to provide direct, virtual care as part of a multidisciplinary...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [
+    "contract",
+    "part-time"
+   ],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 15,
+   "fit_reason": "Clinical role, not writing/communications, direct patient care"
+  },
+  {
+   "title": "(Canada) Software Implementation Consultant – Clinical",
+   "url": "https://jobicy.com/jobs/154225-canada-software-implementation-consultant-clinical",
+   "description": "At PointClickCare our mission is simple: to help providers deliver exceptional care. And that starts with our people. As a leading health tech company that’s founder-led and privately held, we...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Associate Security Researcher",
+   "url": "https://jobicy.com/jobs/158162-associate-security-researcher",
+   "description": "The Role At Cobalt, we are evolving the way we approach security research. We are looking for an Associate Security Researcher who doesn’t just want to “break things,” but who...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Americas Sales Business Partner Manager",
+   "url": "https://jobicy.com/jobs/158143-americas-sales-business-partner-manager",
+   "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "(Canada) Principal ML System Engineer",
+   "url": "https://jobicy.com/jobs/154222-canada-principal-ml-system-engineer",
+   "description": "At PointClickCare our mission is simple: to help providers deliver exceptional care. And that starts with our people. As a leading health tech company that’s founder-led and privately held, we...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Principal Design Program Manager, International Packaging",
+   "url": "https://jobicy.com/jobs/158161-principal-design-program-manager-international-packaging",
+   "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Partner Manager, Data & AI Security",
+   "url": "https://jobicy.com/jobs/158158-senior-partner-manager-data-ai-security",
+   "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Professional Services Engagement Manager",
+   "url": "https://jobicy.com/jobs/147874-professional-services-engagement-manager",
+   "description": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Sr. Staff Engineer (Backend)",
+   "url": "https://jobicy.com/jobs/154215-sr-staff-engineer-backend",
+   "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Forward Deployed Strategist",
+   "url": "https://jobicy.com/jobs/165069-forward-deployed-strategist",
+   "description": "This is a full-time, permanent opportunity for candidates based in the Eastern Time Zone in the United States and authorized to work without sponsorship. Please note that visa sponsorship support...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [
+    "full-time"
+   ],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Applied AI Architect",
+   "url": "https://jobicy.com/jobs/165071-applied-ai-architect",
+   "description": "FEQ427R382 As an Applied AI Architect, you will lead the advanced AI/ML technical strategy for your customers — owning complex architecture discussions, driving platform adoption, and serving as a trusted...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "B2B Customer Onboarding & Success Specialist",
+   "url": "https://jobicy.com/jobs/164984-b2b-customer-onboarding-success-specialist",
+   "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Client Partner, Ecosystem",
+   "url": "https://jobicy.com/jobs/164974-client-partner-ecosystem-2",
+   "description": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Partner Sales Engineer (France)",
+   "url": "https://jobicy.com/jobs/164969-partner-sales-engineer-france",
+   "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it’s not just...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Care Coach (Part-Time)",
+   "url": "https://jobicy.com/jobs/164965-care-coach-part-time",
+   "description": "Why Charlie Health? Millions of people across the country are navigating mental health conditions, substance use disorders, and eating disorders, but too often, they’re met with barriers to care. From...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [
+    "part-time"
+   ],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "GTM Solutions Management Director",
+   "url": "https://jobicy.com/jobs/164964-gtm-solutions-management-director",
+   "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it’s not just...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Technical Oversight – Closing and Funding",
+   "url": "https://jobicy.com/jobs/164961-technical-oversight-closing-and-funding",
+   "description": "About Pylon America’s $13T mortgage market is one of the most important financial systems in the world. It underwrites the middle class and is the mechanism through which millions of...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Healthcare",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Admissions Coordinator – Spanish Speaking",
+   "url": "https://jobicy.com/jobs/164960-admissions-coordinator-spanish-speaking",
+   "description": "Why Charlie Health? Millions of people across the country are navigating mental health conditions, substance use disorders, and eating disorders, but too often, they’re met with barriers to care. From...",
+   "date": "2026-11-30",
    "source": "Jobicy — Healthcare",
    "company": "",
    "types": [],
@@ -5695,8 +6648,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 15,
-   "fit_reason": "Engineering management, healthcare adjacent, not writing"
+   "fit_score": 60,
+   "fit_reason": "Healthcare platform, remote, but management role"
   },
   {
    "title": "Principal Consultant, Sales Effectiveness",
@@ -5790,8 +6743,8 @@
     "hybrid"
    ],
    "category": "writing",
-   "fit_score": 8,
-   "fit_reason": "Analytics role, non-health, not writing"
+   "fit_score": 15,
+   "fit_reason": "Analytics, not content/writing, GoDaddy not healthcare"
   },
   {
    "title": "Licensed Marriage and Family Therapist",
@@ -5819,7 +6772,7 @@
    ],
    "category": "writing",
    "fit_score": 0,
-   "fit_reason": "Engineering role, completely unrelated to writing"
+   "fit_reason": "Engineering role, not writing/content"
   },
   {
    "title": "Director of Product, Growth – Unannounced Game",
@@ -5870,7 +6823,7 @@
    ],
    "category": "writing",
    "fit_score": 5,
-   "fit_reason": "Finance operations, non-health, not writing"
+   "fit_reason": "Finance role, not writing/communications"
   },
   {
    "title": "Staff Product Manager | Referral Program and Client Management",
@@ -5983,8 +6936,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 12,
-   "fit_reason": "Product management, non-health, not writing-focused"
+   "fit_score": 8,
+   "fit_reason": "Product management, not healthcare content writing"
   },
   {
    "title": "Enterprise Sales Director- Southeast Region",
@@ -6029,483 +6982,6 @@
    "types": [],
    "locations": [],
    "category": "writing"
-  },
-  {
-   "title": "Behavioral Health Clinician – Crisis Assessment & Care Navigation (Bilingual Spanish Speaking)",
-   "url": "https://jobicy.com/jobs/157474-behavioral-health-clinician-crisis-assessment-care-navigation-bilingual-spanish-speaking",
-   "description": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million...",
-   "date": "2026-11-28",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Licensed Mental Health Counselor",
-   "url": "https://jobicy.com/jobs/157481-licensed-mental-health-counselor",
-   "description": "1 in 4 people in the US have a treatable mental health condition, but most providers don’t accept insurance, making therapy too expensive for most people. Headway’s mission is to...",
-   "date": "2026-11-28",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Staff Product Manager, Enterprise Products",
-   "url": "https://jobicy.com/jobs/157463-staff-product-manager-enterprise-products",
-   "description": "1 in 4 people in the US have a treatable mental health condition, but most providers don’t accept insurance, making therapy too expensive for most people. Headway’s mission is to...",
-   "date": "2026-11-28",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Developer Advocate – Service Management",
-   "url": "https://jobicy.com/jobs/151723-developer-advocate-service-management",
-   "description": "We are a team of engineers that translate our real-world experience to help our user communities solve problems. With a focus on service management, helping teams respond to incidents, run...",
-   "date": "2026-11-28",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Licensed Independent Mental Health Practitioner",
-   "url": "https://jobicy.com/jobs/164597-licensed-independent-mental-health-practitioner",
-   "description": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Licensed Clinical Social Worker (LCSW)",
-   "url": "https://jobicy.com/jobs/164591-licensed-clinical-social-worker-lcsw-2",
-   "description": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Licensed Clinical Professional Counselor",
-   "url": "https://jobicy.com/jobs/164586-licensed-clinical-professional-counselor-2",
-   "description": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Workforce Management – Real Time Analyst",
-   "url": "https://jobicy.com/jobs/164577-workforce-management-real-time-analyst-3",
-   "description": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers....",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior OR Staff Product Designer",
-   "url": "https://jobicy.com/jobs/164549-senior-or-staff-product-designer",
-   "description": "Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. We’ve built a product that users love, and we plan to...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior Event Specialist",
-   "url": "https://jobicy.com/jobs/164548-senior-event-specialist",
-   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior Manager, Commercial Learning and Development",
-   "url": "https://jobicy.com/jobs/164545-senior-manager-commercial-learning-and-development",
-   "description": "At Elation, our team is committed to enhancing physician and patient quality of life. We are a SaaS cloud-based clinical platform on a mission to enable every patient to receive...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Sales Engineer – Billing",
-   "url": "https://jobicy.com/jobs/164541-sales-engineer-billing",
-   "description": "Elation is looking for an Sales Engineer – Billing to partner with our commercial selling teams as the billing and revenue cycle expert throughout the sales process. When prospects have...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Sales Engineer II | EDU",
-   "url": "https://jobicy.com/jobs/164540-sales-engineer-ii-edu",
-   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Procurement Lead",
-   "url": "https://jobicy.com/jobs/164533-procurement-lead",
-   "description": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Dental Sales Engineer",
-   "url": "https://jobicy.com/jobs/164526-dental-sales-engineer",
-   "description": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Regional Vice President, Biddable",
-   "url": "https://jobicy.com/jobs/164511-regional-vice-president-biddable",
-   "description": "Regional Vice President, Biddable Location: Remote, United States About Doximity Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 20,
-   "fit_reason": "Sales leadership at health company, not writing"
-  },
-  {
-   "title": "Client Success Manager, Enterprise",
-   "url": "https://jobicy.com/jobs/164506-client-success-manager-enterprise-2",
-   "description": "Client Success Manager, Enterprise Solutions Location: Remote About Doximity Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 25,
-   "fit_reason": "Client success at health company, not writing"
-  },
-  {
-   "title": "Senior Clinical Product Lead | 100% Remote within Europe",
-   "url": "https://jobicy.com/jobs/164498-senior-clinical-product-lead-100-remote-within-europe-2",
-   "description": "About Docplanner and Noa Docplanner is a global healthcare platform connecting more than 300,000 doctors with approximately 100 million patients every month across 13 markets. Within Docplanner, Noa is on...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 35,
-   "fit_reason": "Healthcare company product role, limited writing focus"
-  },
-  {
-   "title": "Enterprise Sales Director",
-   "url": "https://jobicy.com/jobs/164488-enterprise-sales-director-6",
-   "description": "The Role We are thrilled to be adding an Enterprise Sales Director to our team. As a senior individual contributor, you’ll source, develop, and land health systems clients throughout your...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Principal Engineering Manager, AI Care",
-   "url": "https://jobicy.com/jobs/164486-principal-engineering-manager-ai-care",
-   "description": "About Pair Team Pair Team is building a new kind of healthcare system across Medicaid, Medicare, and public assistance programs: one that recognizes that access to housing, nutritious food, and...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Lead Growth Analyst",
-   "url": "https://jobicy.com/jobs/157427-lead-growth-analyst",
-   "description": "Fully Remote (UK based) | Competitive Salary + Bonus + Generous Equity | B Corp Certified TrustedHousesitters is a fast growing, direct-to-consumer marketplace that is redefining pet care and travel....",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 10,
-   "fit_reason": "Growth analytics, non-health, not writing"
-  },
-  {
-   "title": "Clinical Research Associate II – FSP",
-   "url": "https://jobicy.com/jobs/157369-clinical-research-associate-ii-fsp",
-   "description": "Precision for Medicine is not your typical CRO. We are passionate about supporting professional growth and are proud to share extremely high CRA retention rates compared to industry averages. CRAs...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Supply Lead",
-   "url": "https://jobicy.com/jobs/157301-supply-lead",
-   "description": "Claru (a Reka business line) · San Francisco or remote · Full-time Text has run out. The physical world — where skill lives — has never been recorded in a...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [
-    "full-time"
-   ],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 5,
-   "fit_reason": "Supply chain role, not writing/content"
-  },
-  {
-   "title": "Member of Sales Staff",
-   "url": "https://jobicy.com/jobs/157298-member-of-sales-staff",
-   "description": "As a Member of Sales Staff, you will: Own a book of prospective accounts end to end: prospecting, discovery, technical evaluation support, negotiation, and close Run discovery calls to understand...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Community Manager",
-   "url": "https://jobicy.com/jobs/157275-community-manager",
-   "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that...",
-   "date": "2026-11-27",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "GTM AI Lead",
-   "url": "https://jobicy.com/jobs/164421-gtm-ai-lead",
-   "description": "About Us Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Enterprise Support Engineer, APAC",
-   "url": "https://jobicy.com/jobs/164420-enterprise-support-engineer-apac",
-   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Certification Program Lead",
-   "url": "https://jobicy.com/jobs/164394-certification-program-lead",
-   "description": "As Certification Program Lead, you will join the Customer Education and Training team and will take ownership of the strategy, execution, and expansion of our current certification initiatives. Your core...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Product Manager, Platform",
-   "url": "https://jobicy.com/jobs/164391-product-manager-platform",
-   "description": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Sales Development Representative",
-   "url": "https://jobicy.com/jobs/164370-sales-development-representative-24",
-   "description": "About Freshpaint: Healthcare is a $4+ trillion industry in the U.S. alone, and it’s undergoing a rapid digital transformation. Hospitals, digital health companies, and life sciences organizations rely on analytics...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Incident Escalations Manager",
-   "url": "https://jobicy.com/jobs/164354-incident-escalations-manager",
-   "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it’s not just...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Director, Sales Engineering (Southern Europe)",
-   "url": "https://jobicy.com/jobs/164348-director-sales-engineering-southern-europe",
-   "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it’s not just...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Clinical Research Associate",
-   "url": "https://jobicy.com/jobs/164347-clinical-research-associate-2",
-   "description": "Precision for Medicine is not your typical CRO. At Precision for Medicine we have brought together new technologies, expertise and operational scale to help the life sciences improve the speed,...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Director, Solutions Architect (Health Plans)",
-   "url": "https://jobicy.com/jobs/164343-director-solutions-architect-health-plans",
-   "description": "About Lantern Lantern is the specialty care platform connecting people with the best care when they need it most. By curating a Network of Excellence comprised of the nation’s top...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Director, Application & AI Security",
-   "url": "https://jobicy.com/jobs/164337-director-application-ai-security",
-   "description": "About Lantern Lantern is the specialty care platform connecting people with the best care when they need it most. By curating a Network of Excellence comprised of the nation’s top...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Private Sector Partnerships Manager",
-   "url": "https://jobicy.com/jobs/164321-private-sector-partnerships-manager",
-   "description": "You: You’re a natural relationship builder with an entrepreneurial spirit, a strategic mind, and a knack for turning conversations into opportunities. In this role, you’ll be PLF’s bridge to the...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior Data Analyst (Customer Success Operations)",
-   "url": "https://jobicy.com/jobs/157257-senior-data-analyst-customer-success-operations",
-   "description": "Company Description At Docplanner Group, we’re on a mission to help people live longer, healthier lives. As the world’s largest healthcare platform, each month, we connect 24 million patients with...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "CX Technology Lead",
-   "url": "https://jobicy.com/jobs/157153-cx-technology-lead",
-   "description": "Not all heroes wear capes — but plenty of them use toilet paper Want to challenge yourself at a purpose-led scale up AND make a difference in the world? Come...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "CX Data Analytics and Insights Lead",
-   "url": "https://jobicy.com/jobs/157151-cx-data-analytics-and-insights-lead",
-   "description": "Not all heroes wear capes — but plenty of them use toilet paper Want to challenge yourself at a purpose-led scale up AND make a difference in the world? Come...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Data Privacy Director",
-   "url": "https://jobicy.com/jobs/157037-data-privacy-director",
-   "description": "JOB SUMMARY: Natera is seeking a Data Privacy Director to help advance and operationalize the enterprise privacy program across our commercial, clinical, and product environments. This is a broad, hands-on...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Senior Product Designer",
-   "url": "https://jobicy.com/jobs/154008-senior-product-designer-14",
-   "description": "Fully Remote (UK based) | Competitive Salary + Bonus + Generous Equity | B Corp Certified TrustedHousesitters is a fast growing, direct-to-consumer marketplace that is redefining pet care and travel....",
-   "date": "2026-11-26",
-   "source": "Jobicy — Healthcare",
-   "company": "",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 8,
-   "fit_reason": "Product design, not healthcare writing"
   },
   {
    "title": "Director, Financial & Corporate Communications",
@@ -6640,14 +7116,201 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 25,
-   "fit_reason": "Marketing role, permanent, non-health sector"
+   "fit_score": 32,
+   "fit_reason": "Marketing/comms but non-health, permanent full-time"
   },
   {
    "title": "Product Communications Specialist",
    "url": "https://jobicy.com/jobs/158461-product-communications-specialist-2",
    "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for...",
    "date": "2026-11-02",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Principal Product Manager – Enterprise Admin Experience",
+   "url": "https://jobicy.com/jobs/165258-principal-product-manager-enterprise-admin-experience",
+   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Principal Engineer, Developer Experience (DevEx)",
+   "url": "https://jobicy.com/jobs/165246-principal-engineer-developer-experience-devex",
+   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Principal Engineer, Data Platform",
+   "url": "https://jobicy.com/jobs/165239-principal-engineer-data-platform",
+   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Commercial Counsel, EMEA",
+   "url": "https://jobicy.com/jobs/165216-commercial-counsel-emea",
+   "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Platform Security Engineer",
+   "url": "https://jobicy.com/jobs/165103-senior-platform-security-engineer",
+   "description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Manager, Performance Creative Strategy",
+   "url": "https://jobicy.com/jobs/158185-manager-performance-creative-strategy",
+   "description": "The Role Wpromote is looking for an ambitious, experienced, and self-motivated Manager, Performance Creative to join our growing Performance Creative team. This role is ideal for someone who thrives in...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Group Account Director, B2B",
+   "url": "https://jobicy.com/jobs/158171-group-account-director-b2b",
+   "description": "The Role Wpromote is looking for a Group Account Director to lead the growth, retention, and strategic direction of some of our largest B2B client relationships. You will serve as...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Manager, SEO",
+   "url": "https://jobicy.com/jobs/158192-manager-seo",
+   "description": "The Role We are looking for an SEO Manager to join our growing team at Wpromote! Our ideal candidate will have a passion for establishing strong relationships with their clients,...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Enterprise Customer Success Manager",
+   "url": "https://jobicy.com/jobs/158230-enterprise-customer-success-manager-11",
+   "description": "Do work that matters. At AlertMedia, everything we do supports our mission: To save lives and minimize loss by identifying active threats globally and facilitating timely communications when an emergency...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Manager, Paid Social",
+   "url": "https://jobicy.com/jobs/158178-manager-paid-social",
+   "description": "The Role Wpromote is looking for a sharp Paid Social Manager to manage scalable full-funnel paid social advertising campaigns across a portfolio of clients. This is a hands-on role: build...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Director, Global Government Affairs (SLED) – Cybersecurity",
+   "url": "https://jobicy.com/jobs/158169-director-global-government-affairs-sled-cybersecurity",
+   "description": "Who is Tenable? Tenable® is the Exposure Management company. Over 40,000 organizations around the globe rely on Tenable to understand and reduce cyber risk. Our global employees support 65 percent...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Clinical Project Coordinator",
+   "url": "https://jobicy.com/jobs/158141-clinical-project-coordinator",
+   "description": "Provide administrative, clerical, implementation and/or processing support to the project teams and stakeholders. Assist with document/process/report development, testing, tracking, distribution, and management. Coordinate meetings, presentations, and training activities, facilitate billing...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Director, Customer Success Operations",
+   "url": "https://jobicy.com/jobs/154237-director-customer-success-operations",
+   "description": "About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs...",
+   "date": "2026-12-01",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Integrated Campaigns Manager",
+   "url": "https://jobicy.com/jobs/165078-integrated-campaigns-manager",
+   "description": "WHO WE ARE: MagicSchool is the premier generative AI platform for teachers. We’re just over 2 years old, and more than 7 million teachers from all over the world have...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Implementation Manager, Financial Services",
+   "url": "https://jobicy.com/jobs/165008-implementation-manager-financial-services",
+   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Senior Security Engineer",
+   "url": "https://jobicy.com/jobs/164988-senior-security-engineer-6",
+   "description": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world’s growing number of Digital Entrepreneurs in the...",
+   "date": "2026-11-30",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Project Manager",
+   "url": "https://jobicy.com/jobs/164970-project-manager-11",
+   "description": "Managing pricing and rebates shouldn’t be a hassle. Enable’s intelligent platform is built for the speed of today’s market, eliminating disconnects between pricing strategy and rebate execution. We help companies...",
+   "date": "2026-11-30",
    "source": "Jobicy — Communications",
    "company": "",
    "types": [],
@@ -6780,8 +7443,8 @@
    ],
    "locations": [],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Compliance advisory, not content/writing role"
+   "fit_score": 22,
+   "fit_reason": "Fintech compliance, not healthcare or content writing"
   },
   {
    "title": "Director, Client Support and Enablement",
@@ -6798,7 +7461,7 @@
    ],
    "category": "marketing",
    "fit_score": 15,
-   "fit_reason": "Customer support leadership, not content writing"
+   "fit_reason": "Customer support leadership, not content/writing focused"
   },
   {
    "title": "Enterprise Sales Development Representative",
@@ -6837,17 +7500,6 @@
    "title": "Director, Paid Social",
    "url": "https://jobicy.com/jobs/151686-director-paid-social",
    "description": "The Role We’re looking for a Director, Paid Social to lead full-funnel paid social strategy, execution, optimization, and measurement for a portfolio of high-growth clients. As a senior leader on...",
-   "date": "2026-11-29",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Sales Development Representative, APAC",
-   "url": "https://jobicy.com/jobs/157915-sales-development-representative-apac",
-   "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive...",
    "date": "2026-11-29",
    "source": "Jobicy — Communications",
    "company": "",
@@ -6966,6 +7618,17 @@
    "category": "marketing"
   },
   {
+   "title": "Behavioral Health Clinician – Crisis Assessment & Care Navigation (Bilingual Spanish Speaking)",
+   "url": "https://jobicy.com/jobs/157474-behavioral-health-clinician-crisis-assessment-care-navigation-bilingual-spanish-speaking",
+   "description": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million...",
+   "date": "2026-11-28",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
    "title": "Associate Director, Paid Social",
    "url": "https://jobicy.com/jobs/151672-associate-director-paid-social",
    "description": "The Role We’re looking for an Associate Director, Paid Social to provide hands-on strategic and tactical leadership across a portfolio of client accounts, with a strong focus on coaching and...",
@@ -7054,6 +7717,28 @@
    "category": "marketing"
   },
   {
+   "title": "Senior Event Specialist",
+   "url": "https://jobicy.com/jobs/164548-senior-event-specialist",
+   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
+   "date": "2026-11-27",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Sales Engineer II | EDU",
+   "url": "https://jobicy.com/jobs/164540-sales-engineer-ii-edu",
+   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
+   "date": "2026-11-27",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
    "title": "Demand Generation Manager, Auto",
    "url": "https://jobicy.com/jobs/164538-demand-generation-manager-auto",
    "description": "Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With...",
@@ -7123,7 +7808,7 @@
    ],
    "category": "marketing",
    "fit_score": 2,
-   "fit_reason": "Software testing, unrelated to writing/content"
+   "fit_reason": "Software testing, remote but irrelevant to profile"
   },
   {
    "title": "Freelance Software Tester | Remote (Argentina)",
@@ -7140,7 +7825,7 @@
    ],
    "category": "marketing",
    "fit_score": 2,
-   "fit_reason": "Software testing, unrelated to writing/content"
+   "fit_reason": "Software testing, remote but irrelevant to profile"
   },
   {
    "title": "VP of Partnerships, EMEA",
@@ -7242,6 +7927,17 @@
    "category": "marketing"
   },
   {
+   "title": "Community Manager",
+   "url": "https://jobicy.com/jobs/157275-community-manager",
+   "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that...",
+   "date": "2026-11-27",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
    "title": "Chief Product Technology Officer – Classter",
    "url": "https://jobicy.com/jobs/151630-chief-product-technology-officer-classter",
    "description": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. We are on a mission to acquire, build, and grow great...",
@@ -7275,13 +7971,24 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 10,
-   "fit_reason": "Graphic design, not healthcare communications"
+   "fit_score": 12,
+   "fit_reason": "Graphic design, not writing/content strategy"
   },
   {
    "title": "Sales Director – Wirehouse (Southeast)",
    "url": "https://jobicy.com/jobs/164446-sales-director-wirehouse-southeast",
    "description": "WisdomTree is seeking an experienced Director of Sales to join our Wirehouse/Independent Broker Dealer (IBD) Channel in the Southeast Atlantic territory (N. Carolina, S, Carolina, Tennessee). This individual will be...",
+   "date": "2026-11-26",
+   "source": "Jobicy — Communications",
+   "company": "",
+   "types": [],
+   "locations": [],
+   "category": "marketing"
+  },
+  {
+   "title": "Enterprise Support Engineer, APAC",
+   "url": "https://jobicy.com/jobs/164420-enterprise-support-engineer-apac",
+   "description": "At Jamf, we believe in an open, flexible culture based on respect and trust. Our track record and thriving work environment all stem from the freedom we grant ourselves to...",
    "date": "2026-11-26",
    "source": "Jobicy — Communications",
    "company": "",
@@ -7400,8 +8107,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 5,
-   "fit_reason": "Program management, not writing/content"
+   "fit_score": 10,
+   "fit_reason": "Program management, not healthcare communications"
   },
   {
    "title": "National Account Director, Enterprise Access",
@@ -7426,250 +8133,6 @@
    "category": "marketing"
   },
   {
-   "title": "Strategic Sales Director, EMEA",
-   "url": "https://jobicy.com/jobs/157268-strategic-sales-director-emea",
-   "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Senior Clinical Project Manager",
-   "url": "https://jobicy.com/jobs/157158-senior-clinical-project-manager",
-   "description": "Precision for Medicine is not your typical CRO. At Precision for Medicine we have brought together new technologies, expertise and operational scale to help the life sciences improve the speed,...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Customer Success Manager",
-   "url": "https://jobicy.com/jobs/157126-customer-success-manager-54",
-   "description": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We’re taking...",
-   "date": "2026-11-26",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Deployment Associate – Accounting Solutions",
-   "url": "https://jobicy.com/jobs/164315-deployment-associate-accounting-solutions",
-   "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight....",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Deployment Lead – ERP Solutions",
-   "url": "https://jobicy.com/jobs/164312-deployment-lead-erp-solutions",
-   "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight....",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Benefits Coordinator",
-   "url": "https://jobicy.com/jobs/164285-benefits-coordinator",
-   "description": "😎 Our Culture Quantum Metric‘s number one objective is happy people, diverse and inclusive culture. We’re passionate about empowering our people to become the best version of themselves, offering coaching...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Crux – Video and Audio Raters – German (Germany)",
-   "url": "https://jobicy.com/jobs/164279-crux-video-and-audio-raters-german-germany",
-   "description": "Overview We are seeking evaluators for a project that combines Search Evaluation and Linguistic Analysis. In this role, you will assess user intent, annotate search queries, classify text, and evaluate...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Crux – Video and Audio Raters – French (France)",
-   "url": "https://jobicy.com/jobs/164278-crux-video-and-audio-raters-french-france",
-   "description": "Overview We are seeking evaluators for a project that combines Search Evaluation and Linguistic Analysis. In this role, you will assess user intent, annotate search queries, classify text, and evaluate...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Staff QE, Mobile",
-   "url": "https://jobicy.com/jobs/164277-staff-qe-mobile",
-   "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Director, Security Operations & Detection Engineering",
-   "url": "https://jobicy.com/jobs/164227-director-security-operations-detection-engineering",
-   "description": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Senior Manager, Sales Technology & AI Enablement",
-   "url": "https://jobicy.com/jobs/164222-senior-manager-sales-technology-ai-enablement",
-   "description": "Reports to: VP, Sales Enablement About Axiom Axiom, a leading global marketplace for on-demand legal talent, is leading a revolution in the legal industry. The Axiom model disrupts the traditional...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Solutions Consultant",
-   "url": "https://jobicy.com/jobs/164220-solutions-consultant-2",
-   "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight....",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Deployment Lead – Accounting Solutions",
-   "url": "https://jobicy.com/jobs/164214-deployment-lead-accounting-solutions",
-   "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight....",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Sr. Clinical Research Associate (Romania)",
-   "url": "https://jobicy.com/jobs/156936-sr-clinical-research-associate-romania",
-   "description": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Patient Onboarding Associate- Call Center (part time hours)",
-   "url": "https://jobicy.com/jobs/153967-patient-onboarding-associate-call-center-part-time-hours-3",
-   "description": "Since 2018, Luna has redefined physical therapy with award-winning technology and proven clinical models. Operating in 28 states with 25+ nationwide partners, we connect patients and providers through an intuitive,...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [
-    "part-time"
-   ],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Business Continuity Management Lead",
-   "url": "https://jobicy.com/jobs/156894-business-continuity-management-lead",
-   "description": "About the Role Mercury is seeking a Business Continuity Management (BCM) Lead to build and lead an enterprise-wide continuity program as we prepare to become a bank. As part of...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Implementations Configuration Specialist – Canada",
-   "url": "https://jobicy.com/jobs/156868-implementations-configuration-specialist-canada",
-   "description": "About AutoFi AutoFi is the leading provider of digital commerce technology that powers the sales and finance experiences for the most innovative brands and dealers in automotive. The AutoFi platform...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Sustaining Operations Engineer",
-   "url": "https://jobicy.com/jobs/149532-sustaining-operations-engineer",
-   "description": "This is a fast-paced engineering role in Linux-based software-defined infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph...",
-   "date": "2026-11-25",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Client Success Manager",
-   "url": "https://jobicy.com/jobs/164188-client-success-manager-7",
-   "description": "BlackCloak’s mission is to protect corporate executives and high-profile individuals in their personal lives, mitigating risks to their families, companies, reputation, and finances. We defend our clients’ digital lives from...",
-   "date": "2026-11-24",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "VP, Strategy and Operations",
-   "url": "https://jobicy.com/jobs/164158-vp-strategy-and-operations",
-   "description": "Attentive® is the AI marketing platform for 1:1 personalization redefining the way brands and people connect. We’re the only marketing platform that combines powerful technology with human expertise to build...",
-   "date": "2026-11-24",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Senior State Government Affairs Manager, Texas & Southeast",
-   "url": "https://jobicy.com/jobs/164154-senior-state-government-affairs-manager-texas-southeast",
-   "description": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with...",
-   "date": "2026-11-24",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
-   "title": "Director, Strategic AI Partnerships",
-   "url": "https://jobicy.com/jobs/164149-director-strategic-ai-partnerships",
-   "description": "Role Description The Dropbox Business Development team builds strategic partnerships that expand product adoption, create new distribution channels, and drive long-term customer and revenue growth. We are hiring a Director...",
-   "date": "2026-11-24",
-   "source": "Jobicy — Communications",
-   "company": "",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
    "title": "Associate Editor, Breaking News",
    "url": "https://job-boards.greenhouse.io/axios/jobs/8304074",
    "description": "Remote (West Coast preferred)",
@@ -7681,25 +8144,14 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 35,
-   "fit_reason": "News editing, remote, but non-health focus"
+   "fit_score": 38,
+   "fit_reason": "News editor remote but non-health content"
   },
   {
    "title": "Editor, Politics (Enterprise)",
    "url": "https://job-boards.greenhouse.io/axios/jobs/8238542",
    "description": "Washington D.C.",
    "date": "2026-09-29",
-   "source": "Axios",
-   "company": "Axios",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Head of Editorial, Axios Live",
-   "url": "https://job-boards.greenhouse.io/axios/jobs/8180828",
-   "description": "Washington DC or NYC",
-   "date": "2026-09-14",
    "source": "Axios",
    "company": "Axios",
    "types": [],
@@ -7798,8 +8250,8 @@
    ],
    "locations": [],
    "category": "writing",
-   "fit_score": 8,
-   "fit_reason": "Design director, not writing/content focused"
+   "fit_score": 30,
+   "fit_reason": "Design director, not writing/content strategy focus"
   },
   {
    "title": "Freelance Creative Director, Writing",
@@ -7814,7 +8266,7 @@
    "locations": [],
    "category": "writing",
    "fit_score": 45,
-   "fit_reason": "Creative director role, non-health, unclear fit"
+   "fit_reason": "Creative direction outside healthcare, remote unknown"
   },
   {
    "title": "Medical Writer/Senior Medical Writer (Medical Affairs)",
@@ -7842,7 +8294,7 @@
    "title": "Scientist, Medical Writing (MD)",
    "url": "https://job-boards.eu.greenhouse.io/clinchoice/jobs/5025335101",
    "description": "Pasig City, Philippines",
-   "date": "2026-11-02",
+   "date": "2026-12-01",
    "source": "ClinChoice",
    "company": "ClinChoice",
    "types": [],
@@ -7867,17 +8319,6 @@
    "date": "2026-11-18",
    "source": "ClinChoice",
    "company": "ClinChoice",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Medical Writer",
-   "url": "https://job-boards.greenhouse.io/omnicomhealth/jobs/5377513008",
-   "description": "Barcelona, ES; Madrid, ES",
-   "date": "2026-10-26",
-   "source": "Omnicom Health",
-   "company": "Omnicom Health",
    "types": [],
    "locations": [],
    "category": "writing"
@@ -7927,8 +8368,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Healthcare creative director, art; Real Chemistry healthcare"
+   "fit_score": 62,
+   "fit_reason": "Creative direction, healthcare agency, remote possible"
   },
   {
    "title": "21GRAMS- Associate Creative Director, Copy",
@@ -7942,8 +8383,23 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 85,
-   "fit_reason": "Healthcare copywriting director; Real Chemistry healthcare specialist"
+   "fit_score": 71,
+   "fit_reason": "Healthcare copywriting, real chemistry agency, remote option"
+  },
+  {
+   "title": "21GRAMS- Creative Director, Art",
+   "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5470048008",
+   "description": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
+   "date": "2026-12-01",
+   "source": "Real Chemistry",
+   "company": "Real Chemistry",
+   "types": [],
+   "locations": [
+    "remote"
+   ],
+   "category": "writing",
+   "fit_score": 15,
+   "fit_reason": "Art-focused, not writing/content work"
   },
   {
    "title": "21GRAMS- Creative Director, Copy",
@@ -7957,8 +8413,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 72,
-   "fit_reason": "Healthcare creative/copy, remote available, but director-level may be full-time"
+   "fit_score": 78,
+   "fit_reason": "Healthcare copy, remote option, strategy-adjacent"
   },
   {
    "title": "21GRAMS- Medical Copywriter",
@@ -7973,13 +8429,13 @@
    ],
    "category": "writing",
    "fit_score": 85,
-   "fit_reason": "Medical copywriting, remote available, strong health content match"
+   "fit_reason": "Medical copywriter, strong health fit, remote"
   },
   {
    "title": "21GRAMS- Senior Copywriter",
    "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5448634008",
    "description": "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA",
-   "date": "2026-11-13",
+   "date": "2026-12-01",
    "source": "Real Chemistry",
    "company": "Real Chemistry",
    "types": [],
@@ -7987,8 +8443,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 78,
-   "fit_reason": "Healthcare senior copywriter, remote available, good fit but unclear contract st"
+   "fit_score": 82,
+   "fit_reason": "Senior copywriter, healthcare, remote available"
   },
   {
    "title": "21GRAMS- Senior Editor",
@@ -8002,8 +8458,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 82,
-   "fit_reason": "Senior editor, healthcare context, remote, aligns with editing expertise"
+   "fit_score": 88,
+   "fit_reason": "Senior editor, healthcare, remote, perfect fit"
   },
   {
    "title": "21GRAMS- Senior Strategist",
@@ -8017,8 +8473,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 86,
-   "fit_reason": "Senior strategist, healthcare, remote, excellent content strategy alignment"
+   "fit_score": 90,
+   "fit_reason": "Senior strategist, healthcare, remote, ideal match"
   },
   {
    "title": "6-month Internship (PR & Comms)",
@@ -8074,17 +8530,6 @@
    "types": [],
    "locations": [],
    "category": "marketing"
-  },
-  {
-   "title": "Medical Copywriter - Advertising",
-   "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5283599008",
-   "description": "Edinburgh - UK; London - UK; Manchester - UK",
-   "date": "2026-11-25",
-   "source": "Real Chemistry",
-   "company": "Real Chemistry",
-   "types": [],
-   "locations": [],
-   "category": "writing"
   },
   {
    "title": "Medical Writer",
@@ -8143,21 +8588,6 @@
   },
   {
    "title": "Senior Medical Writer",
-   "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5464164008",
-   "description": "Remote - USA",
-   "date": "2026-11-16",
-   "source": "Real Chemistry",
-   "company": "Real Chemistry",
-   "types": [],
-   "locations": [
-    "remote"
-   ],
-   "category": "writing",
-   "fit_score": 88,
-   "fit_reason": "Medical writing, remote, strong clinical-to-plain language fit"
-  },
-  {
-   "title": "Senior Medical Writer",
    "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5404546008",
    "description": "Edinburgh - UK; London - UK; Manchester - UK",
    "date": "2026-11-13",
@@ -8182,7 +8612,18 @@
    "title": "Healthcare Content Analyst, Focus Polls",
    "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8827079002",
    "description": "Mumbai, Maharashtra, India; Pune, Maharashtra, India",
-   "date": "2026-10-23",
+   "date": "2026-12-01",
+   "source": "Guidepoint",
+   "company": "Guidepoint",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Strategist, Therapeutics",
+   "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8057224002",
+   "description": "New York, New York, United States",
+   "date": "2026-12-01",
    "source": "Guidepoint",
    "company": "Guidepoint",
    "types": [],
@@ -8256,6 +8697,17 @@
    "category": "journalism"
   },
   {
+   "title": "Deputy Editor, T Magazine",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4758318005",
+   "description": "New York, NY",
+   "date": "2026-11-30",
+   "source": "The New York Times",
+   "company": "The New York Times",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
    "title": "Director, Media Relations & Communications",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747279005",
    "description": "Los Angeles, CA; New York, NY; San Francisco, CA; Washington, DC",
@@ -8265,6 +8717,17 @@
    "types": [],
    "locations": [],
    "category": "marketing"
+  },
+  {
+   "title": "Director of Editorial Planning",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4759512005",
+   "description": "New York, NY",
+   "date": "2026-12-01",
+   "source": "The New York Times",
+   "company": "The New York Times",
+   "types": [],
+   "locations": [],
+   "category": "writing"
   },
   {
    "title": "Editor at Large, Opinion",
@@ -8443,6 +8906,17 @@
    "category": "journalism"
   },
   {
+   "title": "Reporter, Local Newsletter (Phoenix)",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4734057005",
+   "description": "Phoenix, AZ",
+   "date": "2026-11-30",
+   "source": "The New York Times",
+   "company": "The New York Times",
+   "types": [],
+   "locations": [],
+   "category": "journalism"
+  },
+  {
    "title": "Research Director, Audience Insights, Content Insights",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4725392005",
    "description": "New York, NY",
@@ -8474,17 +8948,6 @@
    "types": [],
    "locations": [],
    "category": "writing"
-  },
-  {
-   "title": "Senior Producer, Reporter Video",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4744522005",
-   "description": "London, United Kingdom",
-   "date": "2026-11-24",
-   "source": "The New York Times",
-   "company": "The New York Times",
-   "types": [],
-   "locations": [],
-   "category": "journalism"
   },
   {
    "title": "Senior Producer, Reporter Video",
@@ -8666,7 +9129,7 @@
    "title": "Technical Product Manager II, Content Data Products",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747045005",
    "description": "New York, NY",
-   "date": "2026-11-13",
+   "date": "2026-12-01",
    "source": "The New York Times",
    "company": "The New York Times",
    "types": [],
@@ -8678,17 +9141,6 @@
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4713489005",
    "description": "New York, NY",
    "date": "2026-11-05",
-   "source": "The New York Times",
-   "company": "The New York Times",
-   "types": [],
-   "locations": [],
-   "category": "journalism"
-  },
-  {
-   "title": "Video Journalist, NYT Cooking",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4699543005",
-   "description": "New York, NY",
-   "date": "2026-11-24",
    "source": "The New York Times",
    "company": "The New York Times",
    "types": [],
@@ -8773,10 +9225,43 @@
    "category": "writing"
   },
   {
+   "title": "Senior Writer, Defense Tech",
+   "url": "https://job-boards.greenhouse.io/forbes/jobs/6265590004",
+   "description": "United States",
+   "date": "2026-11-30",
+   "source": "Forbes",
+   "company": "Forbes",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Senior Writer, Entertainment",
+   "url": "https://job-boards.greenhouse.io/forbes/jobs/6265305004",
+   "description": "United States",
+   "date": "2026-11-30",
+   "source": "Forbes",
+   "company": "Forbes",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
    "title": "Social Video Producer & Editor",
    "url": "https://job-boards.greenhouse.io/forbes/jobs/5741751004",
    "description": "Jersey City, NJ",
    "date": "2026-10-23",
+   "source": "Forbes",
+   "company": "Forbes",
+   "types": [],
+   "locations": [],
+   "category": "writing"
+  },
+  {
+   "title": "Staff Writer, Culture & Lifestyle",
+   "url": "https://job-boards.greenhouse.io/forbes/jobs/6266094004",
+   "description": "United States",
+   "date": "2026-11-30",
    "source": "Forbes",
    "company": "Forbes",
    "types": [],
@@ -8865,17 +9350,6 @@
    "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5307340008",
    "description": "Copenhagen, Denmark",
    "date": "2026-11-10",
-   "source": "WPP Media",
-   "company": "WPP Media",
-   "types": [],
-   "locations": [],
-   "category": "writing"
-  },
-  {
-   "title": "Copywriter",
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5437491008",
-   "description": "Warsaw, Poland",
-   "date": "2026-11-27",
    "source": "WPP Media",
    "company": "WPP Media",
    "types": [],
@@ -9070,17 +9544,6 @@
    "category": "marketing"
   },
   {
-   "title": "Consultant, Strategy & Communications",
-   "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8008722003",
-   "description": "Melbourne, Australia",
-   "date": "2026-10-19",
-   "source": "Tenneo",
-   "company": "Tenneo",
-   "types": [],
-   "locations": [],
-   "category": "marketing"
-  },
-  {
    "title": "Director, Corporate Communications",
    "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8217514003",
    "description": "Frankfurt, Germany",
@@ -9148,8 +9611,8 @@
   },
   {
    "title": "Senior Vice President, Corporate Communications",
-   "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8009747003",
-   "description": "San Francisco, United States",
+   "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8009978003",
+   "description": "New York, United States",
    "date": "2026-10-19",
    "source": "Tenneo",
    "company": "Tenneo",
@@ -9159,8 +9622,8 @@
   },
   {
    "title": "Senior Vice President, Corporate Communications",
-   "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8009978003",
-   "description": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8009747003",
+   "description": "San Francisco, United States",
    "date": "2026-10-19",
    "source": "Tenneo",
    "company": "Tenneo",
@@ -9278,8 +9741,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 48,
-   "fit_reason": "Art-focused role, full-time position, healthcare but limited writing focus"
+   "fit_score": 20,
+   "fit_reason": "Art-focused full-time, not writing/content work"
   },
   {
    "title": "Associate Creative Director, Art",
@@ -9322,7 +9785,7 @@
    ],
    "category": "writing",
    "fit_score": 68,
-   "fit_reason": "Healthcare copy, remote, full-time role reduces fit"
+   "fit_reason": "Healthcare copy, remote, but full-time only"
   },
   {
    "title": "Associate Creative Director, Copy",
@@ -9339,7 +9802,7 @@
    ],
    "category": "writing",
    "fit_score": 68,
-   "fit_reason": "Healthcare copy, remote, full-time role reduces fit"
+   "fit_reason": "Healthcare copy, remote, but full-time only"
   },
   {
    "title": "Associate Scientific Director - Medical Communications",
@@ -9356,7 +9819,7 @@
    ],
    "category": "marketing",
    "fit_score": 72,
-   "fit_reason": "Medical communications, remote, full-time, strategy-adjacent but permanent"
+   "fit_reason": "Medical communications, remote, full-time penalty"
   },
   {
    "title": "Associate Scientific Director - Medical Communications",
@@ -9468,7 +9931,7 @@
    ],
    "category": "marketing",
    "fit_score": 78,
-   "fit_reason": "Medical strategy & comms expertise, remote, full-time permanent role"
+   "fit_reason": "Medical strategy & comms, remote, strategy-focused; full-time only"
   },
   {
    "title": "Senior Editorial Project Specialist",
@@ -9549,8 +10012,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 62,
-   "fit_reason": "Strategy role, remote, but vague fit; full-time permanent"
+   "fit_score": 60,
+   "fit_reason": "Strategy role, remote, but vague engagement focus; full-time"
   },
   {
    "title": "Content Marketing Strategist - Canada remote",
@@ -9567,7 +10030,7 @@
    ],
    "category": "writing",
    "fit_score": 35,
-   "fit_reason": "Full-time in-office, non-health, account management focus"
+   "fit_reason": "Content marketing but Brafton generalist; full-time, location unclear"
   },
   {
    "title": "Freelance SEO Content Writer - Dutch",
@@ -9584,7 +10047,7 @@
    ],
    "category": "writing",
    "fit_score": 35,
-   "fit_reason": "Generic SEO writing, non-health, language mismatch"
+   "fit_reason": "SEO content writing, remote, but non-health generic"
   },
   {
    "title": "Freelance SEO Content Writer - Italian",
@@ -9601,7 +10064,7 @@
    ],
    "category": "writing",
    "fit_score": 35,
-   "fit_reason": "Generic SEO writing, non-health, language mismatch"
+   "fit_reason": "SEO content writing, remote, but non-health generic"
   },
   {
    "title": "Freelance SEO Content Writer - Spanish",
@@ -9618,7 +10081,7 @@
    ],
    "category": "writing",
    "fit_score": 35,
-   "fit_reason": "Generic SEO writing, non-health, language mismatch"
+   "fit_reason": "SEO content writing, remote, but non-health generic"
   },
   {
    "title": "Remote Content Writer - Eastern Canada",
@@ -9635,7 +10098,7 @@
    ],
    "category": "writing",
    "fit_score": 38,
-   "fit_reason": "Full-time, writing role but non-health, editorial generic"
+   "fit_reason": "Editorial writing, remote, but Brafton generalist; full-time only"
   },
   {
    "title": "Remote Content Writer - South Africa",
@@ -9652,8 +10115,8 @@
     "remote"
    ],
    "category": "writing",
-   "fit_score": 42,
-   "fit_reason": "Full-time role, generic content writing, non-health"
+   "fit_score": 32,
+   "fit_reason": "Full-time in-office preferred, SEO generic non-health content"
   },
   {
    "title": "Remote SEO Strategist - Canada",
@@ -9670,7 +10133,7 @@
    ],
    "category": "marketing",
    "fit_score": 25,
-   "fit_reason": "Full-time, non-health SEO, not writing or comms focus"
+   "fit_reason": "SEO focus, not writing/content strategy; full-time only"
   },
   {
    "title": "Remote SEO Strategist - South Africa",
@@ -9687,8 +10150,8 @@
     "remote"
    ],
    "category": "marketing",
-   "fit_score": 38,
-   "fit_reason": "Full-time role, generic SEO, non-health context"
+   "fit_score": 15,
+   "fit_reason": "SEO consulting, not healthcare content writing"
   },
   {
    "title": "Account Director, Content (Film/Television/Streaming)",
@@ -9783,7 +10246,7 @@
    ],
    "category": "marketing",
    "fit_score": 20,
-   "fit_reason": "Grant/donor work, non-health, advancement focus, full-time"
+   "fit_reason": "Donor engagement, non-health, advancement focus; full-time only"
   },
   {
    "title": "Social Content Producer, Temporary",
